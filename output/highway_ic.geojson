@@ -1,0 +1,19 @@
+{
+"type": "FeatureCollection",
+"name": "highway_ic",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "label": "岩出根来IC", "N06_012": 2015, "in_kino": false }, "geometry": { "type": "Point", "coordinates": [ 135.306107312824452, 34.287781474283463 ] } },
+{ "type": "Feature", "properties": { "label": "紀の川IC", "N06_012": 2014, "in_kino": true }, "geometry": { "type": "Point", "coordinates": [ 135.367397469412708, 34.288366821690765 ] } },
+{ "type": "Feature", "properties": { "label": "泉佐野JCT", "N06_012": 1994, "in_kino": false }, "geometry": { "type": "Point", "coordinates": [ 135.335207, 34.365082 ] } },
+{ "type": "Feature", "properties": { "label": "泉南IC", "N06_012": 1990, "in_kino": false }, "geometry": { "type": "Point", "coordinates": [ 135.27724, 34.345721 ] } },
+{ "type": "Feature", "properties": { "label": "阪南IC", "N06_012": 1974, "in_kino": false }, "geometry": { "type": "Point", "coordinates": [ 135.268214, 34.335568 ] } },
+{ "type": "Feature", "properties": { "label": "海南東IC", "N06_012": 1974, "in_kino": false }, "geometry": { "type": "Point", "coordinates": [ 135.231413, 34.15623 ] } },
+{ "type": "Feature", "properties": { "label": "上之郷IC", "N06_012": 1994, "in_kino": false }, "geometry": { "type": "Point", "coordinates": [ 135.334588, 34.369358 ] } },
+{ "type": "Feature", "properties": { "label": "紀の川東IC", "N06_012": 2014, "in_kino": true }, "geometry": { "type": "Point", "coordinates": [ 135.41352841, 34.29174062 ] } },
+{ "type": "Feature", "properties": { "label": "かつらぎ西IC", "N06_012": 2014, "in_kino": false }, "geometry": { "type": "Point", "coordinates": [ 135.4741027, 34.29709714 ] } },
+{ "type": "Feature", "properties": { "label": "紀北かつらぎIC", "N06_012": 2012, "in_kino": false }, "geometry": { "type": "Point", "coordinates": [ 135.501836950000012, 34.30250934 ] } },
+{ "type": "Feature", "properties": { "label": "和歌山JCT", "N06_012": 2017, "in_kino": false }, "geometry": { "type": "Point", "coordinates": [ 135.272114495998949, 34.2825935255823 ] } },
+{ "type": "Feature", "properties": { "label": "和歌山南SIC", "N06_012": 2019, "in_kino": false }, "geometry": { "type": "Point", "coordinates": [ 135.228766244598717, 34.20831379321681 ] } }
+]
+}
