@@ -1783,3 +1783,9 @@ out_main = os.path.join(OUT_DIR, 'kinokawa_map.html')
 with open(out_main, 'w', encoding='utf-8') as f:
     f.write(html)
 print('Saved:', out_main, os.path.getsize(out_main), 'bytes')
+
+out_pages = os.path.join(BASE_DIR, 'index.html')
+with open(out_pages, 'w', encoding='utf-8') as f:
+    f.write(html)
+print('Saved:', out_pages, os.path.getsize(out_pages), 'bytes')
+

@@ -2,7 +2,11 @@
 
 国土交通省（国土数値情報）・国土地理院（最適化ベクトルタイル）・自治体公表資料をもとに作成した、**完全オフライン動作・スマホ対応**のインタラクティブ地図です。
 
+## 公開URL（GitHub Pages）
+- https://letitgo1974.github.io/kinokawa-iwade-care-map/ （スマホのブラウザから直接開いて利用・共有できます）
+
 ## 成果物
+- [index.html](index.html) — GitHub Pages公開用ルートHTML（`output/kinokawa_map.html` と同一内容・自動同期）
 - [output/kinokawa_map.html](output/kinokawa_map.html) — 単体完結・オフライン対応インタラクティブ地図（JS無効時も静的SVG地図を表示）
 - [output/kinokawa_care_map.png](output/kinokawa_care_map.png) — 静的PNG版
 - [output/kinokawa_map.png](output/kinokawa_map.png) / [output/kinokawa_map.svg](output/kinokawa_map.svg) — 基本地図画像
