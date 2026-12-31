@@ -1,15 +1,236 @@
 {
-"type": "FeatureCollection",
-"name": "13_訪問型サービスA",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{ "type": "Feature", "properties": { "category": "訪問型サービスA", "subtype": "訪問型サービスA（緩和した基準によるサービス）", "name": "ヘルパーステーションぴーち", "zip": "649-6405", "address": "和歌山県紀の川市東大井321-4", "phone": "0736-78-1877", "note": "事業所番号: 3071701043（※県訪問介護一覧R8.10では電話番号0736-60-1533と記載）", "id": 69, "lat": 34.269466, "lon": 135.366989, "geo_title": "和歌山県紀の川市東大井３２１番地", "geo_level": "地番/街区", "town": "旧打田町", "in_kino": true, "city": "紀の川市", "status": "" }, "geometry": { "type": "Point", "coordinates": [ 135.366989, 34.269466 ] } },
-{ "type": "Feature", "properties": { "category": "訪問型サービスA", "subtype": "訪問型サービスA（緩和した基準によるサービス）", "name": "ホームヘルパーステーション後楽", "zip": "649-6412", "address": "和歌山県紀の川市黒土262", "phone": "0736-77-3575", "note": "事業所番号: 3071201192", "id": 70, "lat": 34.261086, "lon": 135.377838, "geo_title": "和歌山県紀の川市黒土２６２番地", "geo_level": "地番/街区", "town": "旧打田町", "in_kino": true, "city": "紀の川市", "status": "" }, "geometry": { "type": "Point", "coordinates": [ 135.377838, 34.261086 ] } },
-{ "type": "Feature", "properties": { "category": "訪問型サービスA", "subtype": "訪問型サービスA（緩和した基準によるサービス）", "name": "まりっくすホームヘルプサービスセンター打田", "zip": "649-6414", "address": "和歌山県紀の川市打田1336-1 岡ビル", "phone": "0736-77-0653", "note": "事業所番号: 3071200871", "id": 71, "lat": 34.261845, "lon": 135.364899, "geo_title": "和歌山県紀の川市打田１３３６番地", "geo_level": "地番/街区", "town": "旧打田町", "in_kino": true, "city": "紀の川市", "status": "" }, "geometry": { "type": "Point", "coordinates": [ 135.364899, 34.261845 ] } },
-{ "type": "Feature", "properties": { "category": "訪問型サービスA", "subtype": "訪問型サービスA（緩和した基準によるサービス）", "name": "訪問介護ステーションりんく", "zip": "649-6424", "address": "和歌山県紀の川市畑野上333-1", "phone": "0736-79-3832", "note": "事業所番号: 3071700631", "id": 72, "lat": 34.26265, "lon": 135.347809, "geo_title": "和歌山県紀の川市畑野上", "geo_level": "地番/街区", "town": "旧打田町", "in_kino": true, "city": "紀の川市", "status": "" }, "geometry": { "type": "Point", "coordinates": [ 135.347809, 34.26265 ] } },
-{ "type": "Feature", "properties": { "category": "訪問型サービスA", "subtype": "訪問型サービスA（緩和した基準によるサービス）", "name": "ケアランド紀の川", "zip": "649-6445", "address": "和歌山県紀の川市豊田43-5", "phone": "0736-77-5231", "note": "事業所番号: 3071700425", "id": 73, "lat": 34.284374, "lon": 135.352295, "geo_title": "和歌山県紀の川市豊田４３番地", "geo_level": "地番/街区", "town": "旧打田町", "in_kino": true, "city": "紀の川市", "status": "" }, "geometry": { "type": "Point", "coordinates": [ 135.352295, 34.284374 ] } },
-{ "type": "Feature", "properties": { "category": "訪問型サービスA", "subtype": "訪問型サービスA（緩和した基準によるサービス）", "name": "紀の川市社会福祉協議会介護サービス事業所", "zip": "649-6111", "address": "和歌山県紀の川市桃山町最上1253-2", "phone": "0736-66-1200", "note": "事業所番号: 3071200079（※県訪問介護一覧R8.10では電話番号0736-66-1211と記載）", "id": 74, "lat": 34.213924, "lon": 135.352707, "geo_title": "和歌山県紀の川市桃山町最上", "geo_level": "地番/街区", "town": "旧桃山町", "in_kino": true, "city": "紀の川市", "status": "" }, "geometry": { "type": "Point", "coordinates": [ 135.352707, 34.213924 ] } },
-{ "type": "Feature", "properties": { "category": "訪問型サービスA", "subtype": "訪問型サービスA（緩和した基準によるサービス）", "name": "OCEANヘルパーステーション", "zip": "640-0401", "address": "和歌山県紀の川市貴志川町丸栖662-1", "phone": "0736-60-3792", "note": "事業所番号: 3071701126", "id": 75, "lat": 34.232895, "lon": 135.3246, "geo_title": "和歌山県紀の川市貴志川町丸栖６６２番地", "geo_level": "地番/街区", "town": "旧貴志川町", "in_kino": true, "city": "紀の川市", "status": "" }, "geometry": { "type": "Point", "coordinates": [ 135.3246, 34.232895 ] } },
-{ "type": "Feature", "properties": { "category": "訪問型サービスA", "subtype": "訪問型サービスA（緩和した基準によるサービス）", "name": "ホームケアサービスほのか", "zip": "640-0403", "address": "和歌山県紀の川市貴志川町尼寺186", "phone": "0736-65-1117", "note": "事業所番号: 3071201499", "id": 76, "lat": 34.223637, "lon": 135.312103, "geo_title": "和歌山県紀の川市貴志川町尼寺１８６番地", "geo_level": "地番/街区", "town": "旧貴志川町", "in_kino": true, "city": "紀の川市", "status": "" }, "geometry": { "type": "Point", "coordinates": [ 135.312103, 34.223637 ] } }
-]
+  "type": "FeatureCollection",
+  "name": "13_訪問型サービスA",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "category": "訪問型サービスA",
+        "subtype": "訪問型サービスA（緩和した基準によるサービス）",
+        "name": "ヘルパーステーションぴーち",
+        "zip": "649-6405",
+        "address": "和歌山県紀の川市東大井321-4",
+        "phone": "0736-78-1877",
+        "note": "事業所番号: 3071701043（※県訪問介護一覧R8.10では電話番号0736-60-1533と記載）",
+        "id": 69,
+        "lat": 34.268999,
+        "lon": 135.366301,
+        "geo_title": "和歌山県紀の川市東大井321-4（施設位置統一）",
+        "geo_level": "施設位置確認済",
+        "town": "旧打田町",
+        "in_kino": true,
+        "city": "紀の川市",
+        "status": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.366301,
+          34.268999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "category": "訪問型サービスA",
+        "subtype": "訪問型サービスA（緩和した基準によるサービス）",
+        "name": "ホームヘルパーステーション後楽",
+        "zip": "649-6412",
+        "address": "和歌山県紀の川市黒土262",
+        "phone": "0736-77-3575",
+        "note": "事業所番号: 3071201192",
+        "id": 70,
+        "lat": 34.261087,
+        "lon": 135.378692,
+        "geo_title": "和歌山県紀の川市黒土262（施設位置統一）",
+        "geo_level": "施設位置確認済",
+        "town": "旧打田町",
+        "in_kino": true,
+        "city": "紀の川市",
+        "status": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.378692,
+          34.261087
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "category": "訪問型サービスA",
+        "subtype": "訪問型サービスA（緩和した基準によるサービス）",
+        "name": "まりっくすホームヘルプサービスセンター打田",
+        "zip": "649-6414",
+        "address": "和歌山県紀の川市打田1336-1 岡ビル",
+        "phone": "0736-77-0653",
+        "note": "事業所番号: 3071200871",
+        "id": 71,
+        "lat": 34.262106,
+        "lon": 135.365385,
+        "geo_title": "和歌山県紀の川市打田1336-1（施設位置統一）",
+        "geo_level": "施設位置確認済",
+        "town": "旧打田町",
+        "in_kino": true,
+        "city": "紀の川市",
+        "status": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.365385,
+          34.262106
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "category": "訪問型サービスA",
+        "subtype": "訪問型サービスA（緩和した基準によるサービス）",
+        "name": "訪問介護ステーションりんく",
+        "zip": "649-6424",
+        "address": "和歌山県紀の川市畑野上333-1",
+        "phone": "0736-79-3832",
+        "note": "事業所番号: 3071700631",
+        "id": 72,
+        "lat": 34.259971,
+        "lon": 135.347488,
+        "geo_title": "和歌山県紀の川市畑野上333-1（りんく）",
+        "geo_level": "施設位置確認済",
+        "town": "旧打田町",
+        "in_kino": true,
+        "city": "紀の川市",
+        "status": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.347488,
+          34.259971
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "category": "訪問型サービスA",
+        "subtype": "訪問型サービスA（緩和した基準によるサービス）",
+        "name": "ケアランド紀の川",
+        "zip": "649-6445",
+        "address": "和歌山県紀の川市豊田43-5",
+        "phone": "0736-77-5231",
+        "note": "事業所番号: 3071700425",
+        "id": 73,
+        "lat": 34.278911,
+        "lon": 135.350898,
+        "geo_title": "和歌山県紀の川市豊田43-5（ケアランド紀の川）",
+        "geo_level": "施設位置確認済",
+        "town": "旧打田町",
+        "in_kino": true,
+        "city": "紀の川市",
+        "status": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.350898,
+          34.278911
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "category": "訪問型サービスA",
+        "subtype": "訪問型サービスA（緩和した基準によるサービス）",
+        "name": "紀の川市社会福祉協議会介護サービス事業所",
+        "zip": "649-6111",
+        "address": "和歌山県紀の川市桃山町最上1253-2",
+        "phone": "0736-66-1200",
+        "note": "事業所番号: 3071200079（※県訪問介護一覧R8.10では電話番号0736-66-1211と記載）",
+        "id": 74,
+        "lat": 34.219669,
+        "lon": 135.349778,
+        "geo_title": "和歌山県紀の川市桃山町最上1253-2（桃山保健福祉センター）",
+        "geo_level": "施設位置確認済",
+        "town": "旧桃山町",
+        "in_kino": true,
+        "city": "紀の川市",
+        "status": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.349778,
+          34.219669
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "category": "訪問型サービスA",
+        "subtype": "訪問型サービスA（緩和した基準によるサービス）",
+        "name": "OCEANヘルパーステーション",
+        "zip": "640-0401",
+        "address": "和歌山県紀の川市貴志川町丸栖662-1",
+        "phone": "0736-60-3792",
+        "note": "事業所番号: 3071701126",
+        "id": 75,
+        "lat": 34.232052,
+        "lon": 135.323853,
+        "geo_title": "和歌山県紀の川市貴志川町丸栖662-1（施設位置統一）",
+        "geo_level": "施設位置確認済",
+        "town": "旧貴志川町",
+        "in_kino": true,
+        "city": "紀の川市",
+        "status": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.323853,
+          34.232052
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "category": "訪問型サービスA",
+        "subtype": "訪問型サービスA（緩和した基準によるサービス）",
+        "name": "ホームケアサービスほのか",
+        "zip": "640-0403",
+        "address": "和歌山県紀の川市貴志川町尼寺186",
+        "phone": "0736-65-1117",
+        "note": "事業所番号: 3071201499",
+        "id": 76,
+        "lat": 34.223984,
+        "lon": 135.312513,
+        "geo_title": "和歌山県紀の川市貴志川町尼寺186（施設位置統一）",
+        "geo_level": "施設位置確認済",
+        "town": "旧貴志川町",
+        "in_kino": true,
+        "city": "紀の川市",
+        "status": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.312513,
+          34.223984
+        ]
+      }
+    }
+  ]
 }
