@@ -2,6 +2,7 @@
 data/*.zip
 data/*_GML/
 data/extra/
+data/gtfs/
 data/pdf/
 data/isj_kinokawa_gaiku.csv
 data/isj_kinokawa_oaza.csv

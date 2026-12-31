@@ -1,0 +1,7983 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.324987,
+          34.206548
+        ]
+      },
+      "properties": {
+        "stop_id": "47_01",
+        "stop_ids": [
+          "47_01",
+          "47_02"
+        ],
+        "stop_name": "あおば幼稚園前",
+        "primary_group": "comm",
+        "groups": [
+          "comm"
+        ],
+        "route_ids": [
+          "50",
+          "50B"
+        ],
+        "route_names": [
+          "コミバス 西（左）回りコース",
+          "コミバス 東（右）回りコース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.34995,
+          34.21973
+        ]
+      },
+      "properties": {
+        "stop_id": "314_01",
+        "stop_ids": [
+          "314_01"
+        ],
+        "stop_name": "きらめきセンター",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "17"
+        ],
+        "route_names": [
+          "17打田貴志川コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.299396,
+          34.208685
+        ]
+      },
+      "properties": {
+        "stop_id": "544_01",
+        "stop_ids": [
+          "544_01"
+        ],
+        "stop_name": "こうしんの辻",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "21"
+        ],
+        "route_names": [
+          "21西貴志コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.289064,
+          34.209189
+        ]
+      },
+      "properties": {
+        "stop_id": "556_01",
+        "stop_ids": [
+          "556_01"
+        ],
+        "stop_name": "ながやま保育園前",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "21"
+        ],
+        "route_names": [
+          "21西貴志コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.325799,
+          34.235608
+        ]
+      },
+      "properties": {
+        "stop_id": "530_01",
+        "stop_ids": [
+          "530_01"
+        ],
+        "stop_name": "はりま池公園",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "20"
+        ],
+        "route_names": [
+          "20東貴志丸栖コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.451221,
+          34.30073
+        ]
+      },
+      "properties": {
+        "stop_id": "109_01",
+        "stop_ids": [
+          "109_01",
+          "109_02"
+        ],
+        "stop_name": "ふうの丘前",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "10"
+        ],
+        "route_names": [
+          "10名手上那賀支所コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.28666,
+          34.21027
+        ]
+      },
+      "properties": {
+        "stop_id": "552_01",
+        "stop_ids": [
+          "552_01"
+        ],
+        "stop_name": "ふれあい公園",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "21"
+        ],
+        "route_names": [
+          "21西貴志コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.28687,
+          34.211916
+        ]
+      },
+      "properties": {
+        "stop_id": "553_01",
+        "stop_ids": [
+          "553_01"
+        ],
+        "stop_name": "ふれあい公園北",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "21"
+        ],
+        "route_names": [
+          "21西貴志コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.351539,
+          34.277174
+        ]
+      },
+      "properties": {
+        "stop_id": "33_01",
+        "stop_ids": [
+          "33_01",
+          "33_02"
+        ],
+        "stop_name": "めっけもん広場前",
+        "primary_group": "comm",
+        "groups": [
+          "comm",
+          "circ"
+        ],
+        "route_ids": [
+          "50",
+          "50B",
+          "15"
+        ],
+        "route_names": [
+          "コミバス 西（左）回りコース",
+          "コミバス 東（右）回りコース",
+          "15三谷コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.413696,
+          34.262951
+        ]
+      },
+      "properties": {
+        "stop_id": "216_01",
+        "stop_ids": [
+          "216_01"
+        ],
+        "stop_name": "エバーグリーン団地前",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "13"
+        ],
+        "route_names": [
+          "13長田竜門コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.405697,
+          34.268017
+        ]
+      },
+      "properties": {
+        "stop_id": "602_01",
+        "stop_ids": [
+          "602_01"
+        ],
+        "stop_name": "オークワ粉河店",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "12",
+          "13"
+        ],
+        "route_names": [
+          "12赤尾藤井コース",
+          "13長田竜門コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.338572,
+          34.258975
+        ]
+      },
+      "properties": {
+        "stop_id": "304_01",
+        "stop_ids": [
+          "304_01"
+        ],
+        "stop_name": "オーストリート前",
+        "primary_group": "circ",
+        "groups": [
+          "circ",
+          "resv"
+        ],
+        "route_ids": [
+          "17",
+          "30",
+          "31"
+        ],
+        "route_names": [
+          "17打田貴志川コース",
+          "30桃山鞆渕コース",
+          "【予約】31桃山鞆渕コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.441089,
+          34.274676
+        ]
+      },
+      "properties": {
+        "stop_id": "600_01",
+        "stop_ids": [
+          "600_01"
+        ],
+        "stop_name": "コメリ那賀店",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "10",
+          "11"
+        ],
+        "route_names": [
+          "10名手上那賀支所コース",
+          "11川原西脇コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.317268,
+          34.217498
+        ]
+      },
+      "properties": {
+        "stop_id": "321_01",
+        "stop_ids": [
+          "321_01",
+          "321_02"
+        ],
+        "stop_name": "ショッピングタウン前",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "17",
+          "20"
+        ],
+        "route_names": [
+          "17打田貴志川コース",
+          "20東貴志丸栖コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.356368,
+          34.219386
+        ]
+      },
+      "properties": {
+        "stop_id": "313_01",
+        "stop_ids": [
+          "313_01"
+        ],
+        "stop_name": "三和公民館前",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "17"
+        ],
+        "route_names": [
+          "17打田貴志川コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.391874,
+          34.195576
+        ]
+      },
+      "properties": {
+        "stop_id": "334_01",
+        "stop_ids": [
+          "334_01"
+        ],
+        "stop_name": "三宝寺集会所前",
+        "primary_group": "circ",
+        "groups": [
+          "circ",
+          "resv"
+        ],
+        "route_ids": [
+          "32",
+          "33"
+        ],
+        "route_names": [
+          "32細野貴志川コース",
+          "【予約】33細野貴志川コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.352306,
+          34.231003
+        ]
+      },
+      "properties": {
+        "stop_id": "311_01",
+        "stop_ids": [
+          "311_01"
+        ],
+        "stop_name": "三船神社前",
+        "primary_group": "circ",
+        "groups": [
+          "circ",
+          "resv"
+        ],
+        "route_ids": [
+          "17",
+          "30",
+          "31"
+        ],
+        "route_names": [
+          "17打田貴志川コース",
+          "30桃山鞆渕コース",
+          "【予約】31桃山鞆渕コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.387161,
+          34.271037
+        ]
+      },
+      "properties": {
+        "stop_id": "611_01",
+        "stop_ids": [
+          "611_01"
+        ],
+        "stop_name": "上田井",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "12",
+          "13"
+        ],
+        "route_names": [
+          "12赤尾藤井コース",
+          "13長田竜門コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.42837,
+          34.282617
+        ]
+      },
+      "properties": {
+        "stop_id": "202_01",
+        "stop_ids": [
+          "202_01"
+        ],
+        "stop_name": "上野井団地前",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "11"
+        ],
+        "route_names": [
+          "11川原西脇コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.339736,
+          34.25712
+        ]
+      },
+      "properties": {
+        "stop_id": "30_01",
+        "stop_ids": [
+          "30_01",
+          "30_02"
+        ],
+        "stop_name": "下井阪",
+        "primary_group": "comm",
+        "groups": [
+          "comm"
+        ],
+        "route_ids": [
+          "50",
+          "50B"
+        ],
+        "route_names": [
+          "コミバス 西（左）回りコース",
+          "コミバス 東（右）回りコース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.34157,
+          34.26264
+        ]
+      },
+      "properties": {
+        "stop_id": "303_01",
+        "stop_ids": [
+          "303_01",
+          "303_02"
+        ],
+        "stop_name": "下井阪駅東",
+        "primary_group": "comm",
+        "groups": [
+          "comm",
+          "circ"
+        ],
+        "route_ids": [
+          "50",
+          "50B",
+          "17"
+        ],
+        "route_names": [
+          "コミバス 西（左）回りコース",
+          "コミバス 東（右）回りコース",
+          "17打田貴志川コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.49372,
+          34.22682
+        ]
+      },
+      "properties": {
+        "stop_id": "422_01",
+        "stop_ids": [
+          "422_01"
+        ],
+        "stop_name": "下志賀",
+        "primary_group": "circ",
+        "groups": [
+          "circ",
+          "resv"
+        ],
+        "route_ids": [
+          "30",
+          "31"
+        ],
+        "route_names": [
+          "30桃山鞆渕コース",
+          "【予約】31桃山鞆渕コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.368759,
+          34.22007
+        ]
+      },
+      "properties": {
+        "stop_id": "402_01",
+        "stop_ids": [
+          "402_01"
+        ],
+        "stop_name": "中の宮",
+        "primary_group": "circ",
+        "groups": [
+          "circ",
+          "resv"
+        ],
+        "route_ids": [
+          "30",
+          "31"
+        ],
+        "route_names": [
+          "30桃山鞆渕コース",
+          "【予約】31桃山鞆渕コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.415929,
+          34.287358
+        ]
+      },
+      "properties": {
+        "stop_id": "213_01",
+        "stop_ids": [
+          "213_01"
+        ],
+        "stop_name": "中ノ才児童館前",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "11"
+        ],
+        "route_names": [
+          "11川原西脇コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.411703,
+          34.281519
+        ]
+      },
+      "properties": {
+        "stop_id": "214_01",
+        "stop_ids": [
+          "214_01"
+        ],
+        "stop_name": "中ノ才南",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "11"
+        ],
+        "route_names": [
+          "11川原西脇コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.34239,
+          34.27342
+        ]
+      },
+      "properties": {
+        "stop_id": "241_01",
+        "stop_ids": [
+          "241_01",
+          "241_02"
+        ],
+        "stop_name": "中三谷",
+        "primary_group": "comm",
+        "groups": [
+          "comm",
+          "circ"
+        ],
+        "route_ids": [
+          "50",
+          "50B",
+          "15"
+        ],
+        "route_names": [
+          "コミバス 西（左）回りコース",
+          "コミバス 東（右）回りコース",
+          "15三谷コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.403299,
+          34.292518
+        ]
+      },
+      "properties": {
+        "stop_id": "138_01",
+        "stop_ids": [
+          "138_01"
+        ],
+        "stop_name": "中津川南",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "12"
+        ],
+        "route_names": [
+          "12赤尾藤井コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.314081,
+          34.259775
+        ]
+      },
+      "properties": {
+        "stop_id": "51_01",
+        "stop_ids": [
+          "51_01"
+        ],
+        "stop_name": "中迫南（フォレストモール岩出）",
+        "primary_group": "comm",
+        "groups": [
+          "comm"
+        ],
+        "route_ids": [
+          "50",
+          "50B"
+        ],
+        "route_names": [
+          "コミバス 西（左）回りコース",
+          "コミバス 東（右）回りコース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.32338,
+          34.232255
+        ]
+      },
+      "properties": {
+        "stop_id": "522_01",
+        "stop_ids": [
+          "522_01",
+          "522_02",
+          "522_03",
+          "522_04"
+        ],
+        "stop_name": "丸栖コミュニティセンター",
+        "primary_group": "comm",
+        "groups": [
+          "comm",
+          "circ"
+        ],
+        "route_ids": [
+          "50",
+          "50B",
+          "20"
+        ],
+        "route_names": [
+          "コミバス 西（左）回りコース",
+          "コミバス 東（右）回りコース",
+          "20東貴志丸栖コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.32607,
+          34.232858
+        ]
+      },
+      "properties": {
+        "stop_id": "523_01",
+        "stop_ids": [
+          "523_01"
+        ],
+        "stop_name": "丸栖保育所前",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "20"
+        ],
+        "route_names": [
+          "20東貴志丸栖コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.326663,
+          34.240314
+        ]
+      },
+      "properties": {
+        "stop_id": "19_01",
+        "stop_ids": [
+          "19_01",
+          "19_02"
+        ],
+        "stop_name": "丸栖北",
+        "primary_group": "comm",
+        "groups": [
+          "comm"
+        ],
+        "route_ids": [
+          "50",
+          "50B"
+        ],
+        "route_names": [
+          "コミバス 西（左）回りコース",
+          "コミバス 東（右）回りコース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.32579,
+          34.23845
+        ]
+      },
+      "properties": {
+        "stop_id": "527_01",
+        "stop_ids": [
+          "527_01"
+        ],
+        "stop_name": "丸栖北公民館",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "20"
+        ],
+        "route_names": [
+          "20東貴志丸栖コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.329321,
+          34.23389
+        ]
+      },
+      "properties": {
+        "stop_id": "524_01",
+        "stop_ids": [
+          "524_01"
+        ],
+        "stop_name": "丸栖東清水坂",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "20"
+        ],
+        "route_names": [
+          "20東貴志丸栖コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.320781,
+          34.228454
+        ]
+      },
+      "properties": {
+        "stop_id": "521_01",
+        "stop_ids": [
+          "521_01",
+          "521_02"
+        ],
+        "stop_name": "丸田橋北",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "20"
+        ],
+        "route_names": [
+          "20東貴志丸栖コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.429372,
+          34.277223
+        ]
+      },
+      "properties": {
+        "stop_id": "201_01",
+        "stop_ids": [
+          "201_01"
+        ],
+        "stop_name": "丹生橋東",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "11"
+        ],
+        "route_names": [
+          "11川原西脇コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.326967,
+          34.211416
+        ]
+      },
+      "properties": {
+        "stop_id": "505_01",
+        "stop_ids": [
+          "505_01",
+          "505_02"
+        ],
+        "stop_name": "丹生神社鳥居前",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "20"
+        ],
+        "route_names": [
+          "20東貴志丸栖コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.36584,
+          34.22314
+        ]
+      },
+      "properties": {
+        "stop_id": "401_01",
+        "stop_ids": [
+          "401_01"
+        ],
+        "stop_name": "五百谷口",
+        "primary_group": "circ",
+        "groups": [
+          "circ",
+          "resv"
+        ],
+        "route_ids": [
+          "30",
+          "31"
+        ],
+        "route_names": [
+          "30桃山鞆渕コース",
+          "【予約】31桃山鞆渕コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.31387,
+          34.20242
+        ]
+      },
+      "properties": {
+        "stop_id": "48_01",
+        "stop_ids": [
+          "48_01",
+          "48_02"
+        ],
+        "stop_name": "井ノ口",
+        "primary_group": "comm",
+        "groups": [
+          "comm"
+        ],
+        "route_ids": [
+          "50",
+          "50B"
+        ],
+        "route_names": [
+          "コミバス 西（左）回りコース",
+          "コミバス 東（右）回りコース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.318773,
+          34.20726
+        ]
+      },
+      "properties": {
+        "stop_id": "507_01",
+        "stop_ids": [
+          "507_01"
+        ],
+        "stop_name": "井ノ口下",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "20"
+        ],
+        "route_names": [
+          "20東貴志丸栖コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.31685,
+          34.19828
+        ]
+      },
+      "properties": {
+        "stop_id": "513_01",
+        "stop_ids": [
+          "513_01",
+          "513_02",
+          "513_03",
+          "513_04"
+        ],
+        "stop_name": "井ノ口大滝",
+        "primary_group": "comm",
+        "groups": [
+          "comm",
+          "circ"
+        ],
+        "route_ids": [
+          "50",
+          "50B",
+          "20"
+        ],
+        "route_names": [
+          "コミバス 西（左）回りコース",
+          "コミバス 東（右）回りコース",
+          "20東貴志丸栖コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.313829,
+          34.202515
+        ]
+      },
+      "properties": {
+        "stop_id": "514_01",
+        "stop_ids": [
+          "514_01",
+          "514_02"
+        ],
+        "stop_name": "井ノ口帆布",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "20"
+        ],
+        "route_names": [
+          "20東貴志丸栖コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.315595,
+          34.206784
+        ]
+      },
+      "properties": {
+        "stop_id": "508_01",
+        "stop_ids": [
+          "508_01"
+        ],
+        "stop_name": "井ノ口郵便局前",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "20"
+        ],
+        "route_names": [
+          "20東貴志丸栖コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.413136,
+          34.269097
+        ]
+      },
+      "properties": {
+        "stop_id": "126_01",
+        "stop_ids": [
+          "126_01",
+          "126_02"
+        ],
+        "stop_name": "井田",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "11",
+          "13"
+        ],
+        "route_names": [
+          "11川原西脇コース",
+          "13長田竜門コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.451577,
+          34.292064
+        ]
+      },
+      "properties": {
+        "stop_id": "114_01",
+        "stop_ids": [
+          "114_01"
+        ],
+        "stop_name": "佃",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "10"
+        ],
+        "route_names": [
+          "10名手上那賀支所コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.40137,
+          34.197105
+        ]
+      },
+      "properties": {
+        "stop_id": "335_01",
+        "stop_ids": [
+          "335_01"
+        ],
+        "stop_name": "光長集会所前",
+        "primary_group": "circ",
+        "groups": [
+          "circ",
+          "resv"
+        ],
+        "route_ids": [
+          "32",
+          "33"
+        ],
+        "route_names": [
+          "32細野貴志川コース",
+          "【予約】33細野貴志川コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.34654,
+          34.24641
+        ]
+      },
+      "properties": {
+        "stop_id": "306_01",
+        "stop_ids": [
+          "306_01"
+        ],
+        "stop_name": "八坂神社前",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "17"
+        ],
+        "route_names": [
+          "17打田貴志川コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.36596,
+          34.26277
+        ]
+      },
+      "properties": {
+        "stop_id": "36_01",
+        "stop_ids": [
+          "36_01"
+        ],
+        "stop_name": "公立那賀病院",
+        "primary_group": "comm",
+        "groups": [
+          "comm"
+        ],
+        "route_ids": [
+          "50",
+          "50B"
+        ],
+        "route_names": [
+          "コミバス 西（左）回りコース",
+          "コミバス 東（右）回りコース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.4735,
+          34.22484
+        ]
+      },
+      "properties": {
+        "stop_id": "420_01",
+        "stop_ids": [
+          "420_01"
+        ],
+        "stop_name": "出会橋",
+        "primary_group": "circ",
+        "groups": [
+          "circ",
+          "resv"
+        ],
+        "route_ids": [
+          "30",
+          "31"
+        ],
+        "route_names": [
+          "30桃山鞆渕コース",
+          "【予約】31桃山鞆渕コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.437626,
+          34.296439
+        ]
+      },
+      "properties": {
+        "stop_id": "106_01",
+        "stop_ids": [
+          "106_01",
+          "106_02"
+        ],
+        "stop_name": "切畑",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "10"
+        ],
+        "route_names": [
+          "10名手上那賀支所コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.319164,
+          34.219856
+        ]
+      },
+      "properties": {
+        "stop_id": "501_01",
+        "stop_ids": [
+          "501_01"
+        ],
+        "stop_name": "前田",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "20"
+        ],
+        "route_names": [
+          "20東貴志丸栖コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.322987,
+          34.219008
+        ]
+      },
+      "properties": {
+        "stop_id": "502_01",
+        "stop_ids": [
+          "502_01"
+        ],
+        "stop_name": "前田ロータリー東",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "20"
+        ],
+        "route_names": [
+          "20東貴志丸栖コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.31816,
+          34.22401
+        ]
+      },
+      "properties": {
+        "stop_id": "520_01",
+        "stop_ids": [
+          "520_01",
+          "520_02"
+        ],
+        "stop_name": "前田地蔵寺前",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "20"
+        ],
+        "route_names": [
+          "20東貴志丸栖コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.36183,
+          34.28229
+        ]
+      },
+      "properties": {
+        "stop_id": "232_01",
+        "stop_ids": [
+          "232_01"
+        ],
+        "stop_name": "北中",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "14"
+        ],
+        "route_names": [
+          "14北勢田コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.373272,
+          34.288146
+        ]
+      },
+      "properties": {
+        "stop_id": "235_01",
+        "stop_ids": [
+          "235_01"
+        ],
+        "stop_name": "北勢田ハイテクパーク",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "14"
+        ],
+        "route_names": [
+          "14北勢田コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.46988,
+          34.22323
+        ]
+      },
+      "properties": {
+        "stop_id": "419_01",
+        "stop_ids": [
+          "419_01"
+        ],
+        "stop_name": "北原",
+        "primary_group": "circ",
+        "groups": [
+          "circ",
+          "resv"
+        ],
+        "route_ids": [
+          "30",
+          "31"
+        ],
+        "route_names": [
+          "30桃山鞆渕コース",
+          "【予約】31桃山鞆渕コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.363193,
+          34.275043
+        ]
+      },
+      "properties": {
+        "stop_id": "230_01",
+        "stop_ids": [
+          "230_01"
+        ],
+        "stop_name": "北大井",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "14"
+        ],
+        "route_names": [
+          "14北勢田コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.31635,
+          34.229
+        ]
+      },
+      "properties": {
+        "stop_id": "18_01",
+        "stop_ids": [
+          "18_01",
+          "18_02"
+        ],
+        "stop_name": "北山",
+        "primary_group": "comm",
+        "groups": [
+          "comm"
+        ],
+        "route_ids": [
+          "50",
+          "50B"
+        ],
+        "route_names": [
+          "コミバス 西（左）回りコース",
+          "コミバス 東（右）回りコース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.386046,
+          34.281044
+        ]
+      },
+      "properties": {
+        "stop_id": "142_01",
+        "stop_ids": [
+          "142_01",
+          "142_02"
+        ],
+        "stop_name": "北志野",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "12"
+        ],
+        "route_names": [
+          "12赤尾藤井コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.349356,
+          34.264696
+        ]
+      },
+      "properties": {
+        "stop_id": "301_01",
+        "stop_ids": [
+          "301_01"
+        ],
+        "stop_name": "北畑野上",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "17"
+        ],
+        "route_names": [
+          "17打田貴志川コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.350977,
+          34.234295
+        ]
+      },
+      "properties": {
+        "stop_id": "310_01",
+        "stop_ids": [
+          "310_01"
+        ],
+        "stop_name": "北神田",
+        "primary_group": "circ",
+        "groups": [
+          "circ",
+          "resv"
+        ],
+        "route_ids": [
+          "17",
+          "30",
+          "31"
+        ],
+        "route_names": [
+          "17打田貴志川コース",
+          "30桃山鞆渕コース",
+          "【予約】31桃山鞆渕コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.3896,
+          34.281131
+        ]
+      },
+      "properties": {
+        "stop_id": "141_01",
+        "stop_ids": [
+          "141_01",
+          "141_02"
+        ],
+        "stop_name": "北長田",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "12"
+        ],
+        "route_names": [
+          "12赤尾藤井コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.390362,
+          34.28385
+        ]
+      },
+      "properties": {
+        "stop_id": "140_01",
+        "stop_ids": [
+          "140_01"
+        ],
+        "stop_name": "北長田中",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "12"
+        ],
+        "route_names": [
+          "12赤尾藤井コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.382722,
+          34.280942
+        ]
+      },
+      "properties": {
+        "stop_id": "143_01",
+        "stop_ids": [
+          "143_01"
+        ],
+        "stop_name": "南志野",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "12"
+        ],
+        "route_names": [
+          "12赤尾藤井コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.382507,
+          34.276154
+        ]
+      },
+      "properties": {
+        "stop_id": "145_01",
+        "stop_ids": [
+          "145_01"
+        ],
+        "stop_name": "南志野南",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "12"
+        ],
+        "route_names": [
+          "12赤尾藤井コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.382745,
+          34.279797
+        ]
+      },
+      "properties": {
+        "stop_id": "144_01",
+        "stop_ids": [
+          "144_01"
+        ],
+        "stop_name": "南志野集会所前",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "12"
+        ],
+        "route_names": [
+          "12赤尾藤井コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.352257,
+          34.272661
+        ]
+      },
+      "properties": {
+        "stop_id": "34_01",
+        "stop_ids": [
+          "34_01",
+          "34_02"
+        ],
+        "stop_name": "古和田",
+        "primary_group": "comm",
+        "groups": [
+          "comm",
+          "circ"
+        ],
+        "route_ids": [
+          "50",
+          "50B",
+          "15"
+        ],
+        "route_names": [
+          "コミバス 西（左）回りコース",
+          "コミバス 東（右）回りコース",
+          "15三谷コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.462735,
+          34.306732
+        ]
+      },
+      "properties": {
+        "stop_id": "110_01",
+        "stop_ids": [
+          "110_01"
+        ],
+        "stop_name": "名手上",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "10"
+        ],
+        "route_names": [
+          "10名手上那賀支所コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.46404,
+          34.30961
+        ]
+      },
+      "properties": {
+        "stop_id": "111_01",
+        "stop_ids": [
+          "111_01"
+        ],
+        "stop_name": "名手上北",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "10"
+        ],
+        "route_names": [
+          "10名手上那賀支所コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.449104,
+          34.288273
+        ]
+      },
+      "properties": {
+        "stop_id": "115_01",
+        "stop_ids": [
+          "115_01"
+        ],
+        "stop_name": "名手下",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "10"
+        ],
+        "route_names": [
+          "10名手上那賀支所コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.434561,
+          34.276344
+        ]
+      },
+      "properties": {
+        "stop_id": "155_01",
+        "stop_ids": [
+          "155_01"
+        ],
+        "stop_name": "名手公民館前",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "10"
+        ],
+        "route_names": [
+          "10名手上那賀支所コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.433777,
+          34.273334
+        ]
+      },
+      "properties": {
+        "stop_id": "101_01",
+        "stop_ids": [
+          "101_01"
+        ],
+        "stop_name": "名手駅前",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "10",
+          "11"
+        ],
+        "route_names": [
+          "10名手上那賀支所コース",
+          "11川原西脇コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.428645,
+          34.201501
+        ]
+      },
+      "properties": {
+        "stop_id": "412_01",
+        "stop_ids": [
+          "412_01"
+        ],
+        "stop_name": "和田",
+        "primary_group": "circ",
+        "groups": [
+          "circ",
+          "resv"
+        ],
+        "route_ids": [
+          "30",
+          "31"
+        ],
+        "route_names": [
+          "30桃山鞆渕コース",
+          "【予約】31桃山鞆渕コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.391641,
+          34.221396
+        ]
+      },
+      "properties": {
+        "stop_id": "406_01",
+        "stop_ids": [
+          "406_01"
+        ],
+        "stop_name": "善田集会所前",
+        "primary_group": "circ",
+        "groups": [
+          "circ",
+          "resv"
+        ],
+        "route_ids": [
+          "30",
+          "31"
+        ],
+        "route_names": [
+          "30桃山鞆渕コース",
+          "【予約】31桃山鞆渕コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.363778,
+          34.278721
+        ]
+      },
+      "properties": {
+        "stop_id": "231_01",
+        "stop_ids": [
+          "231_01",
+          "231_02"
+        ],
+        "stop_name": "四日市",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "14"
+        ],
+        "route_names": [
+          "14北勢田コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.307607,
+          34.203799
+        ]
+      },
+      "properties": {
+        "stop_id": "542_01",
+        "stop_ids": [
+          "542_01"
+        ],
+        "stop_name": "国主せせらぎ台上",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "21"
+        ],
+        "route_names": [
+          "21西貴志コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.306537,
+          34.204146
+        ]
+      },
+      "properties": {
+        "stop_id": "540_01",
+        "stop_ids": [
+          "540_01"
+        ],
+        "stop_name": "国主せせらぎ台下",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "21"
+        ],
+        "route_names": [
+          "21西貴志コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.306533,
+          34.202793
+        ]
+      },
+      "properties": {
+        "stop_id": "541_01",
+        "stop_ids": [
+          "541_01"
+        ],
+        "stop_name": "国主せせらぎ台南",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "21"
+        ],
+        "route_names": [
+          "21西貴志コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.308611,
+          34.206474
+        ]
+      },
+      "properties": {
+        "stop_id": "539_01",
+        "stop_ids": [
+          "539_01"
+        ],
+        "stop_name": "国主会館前",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "21"
+        ],
+        "route_names": [
+          "21西貴志コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.342206,
+          34.269138
+        ]
+      },
+      "properties": {
+        "stop_id": "31_01",
+        "stop_ids": [
+          "31_01",
+          "31_02"
+        ],
+        "stop_name": "国分寺東",
+        "primary_group": "comm",
+        "groups": [
+          "comm"
+        ],
+        "route_ids": [
+          "50",
+          "50B"
+        ],
+        "route_names": [
+          "コミバス 西（左）回りコース",
+          "コミバス 東（右）回りコース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.416259,
+          34.186903
+        ]
+      },
+      "properties": {
+        "stop_id": "337_01",
+        "stop_ids": [
+          "337_01"
+        ],
+        "stop_name": "垣内",
+        "primary_group": "circ",
+        "groups": [
+          "circ",
+          "resv"
+        ],
+        "route_ids": [
+          "32",
+          "33"
+        ],
+        "route_names": [
+          "32細野貴志川コース",
+          "【予約】33細野貴志川コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.429039,
+          34.306582
+        ]
+      },
+      "properties": {
+        "stop_id": "209_01",
+        "stop_ids": [
+          "209_01"
+        ],
+        "stop_name": "堂田辻",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "11"
+        ],
+        "route_names": [
+          "11川原西脇コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.324329,
+          34.237963
+        ]
+      },
+      "properties": {
+        "stop_id": "528_01",
+        "stop_ids": [
+          "528_01"
+        ],
+        "stop_name": "塚本団地",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "20"
+        ],
+        "route_names": [
+          "20東貴志丸栖コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.32426,
+          34.23642
+        ]
+      },
+      "properties": {
+        "stop_id": "529_01",
+        "stop_ids": [
+          "529_01"
+        ],
+        "stop_name": "塚本集会所",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "20"
+        ],
+        "route_names": [
+          "20東貴志丸栖コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.384039,
+          34.217189
+        ]
+      },
+      "properties": {
+        "stop_id": "405_01",
+        "stop_ids": [
+          "405_01"
+        ],
+        "stop_name": "大原",
+        "primary_group": "circ",
+        "groups": [
+          "circ",
+          "resv"
+        ],
+        "route_ids": [
+          "30",
+          "31"
+        ],
+        "route_names": [
+          "30桃山鞆渕コース",
+          "【予約】31桃山鞆渕コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.38084,
+          34.21447
+        ]
+      },
+      "properties": {
+        "stop_id": "404_01",
+        "stop_ids": [
+          "404_01"
+        ],
+        "stop_name": "大原口",
+        "primary_group": "circ",
+        "groups": [
+          "circ",
+          "resv"
+        ],
+        "route_ids": [
+          "30",
+          "31"
+        ],
+        "route_names": [
+          "30桃山鞆渕コース",
+          "【予約】31桃山鞆渕コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.43085,
+          34.21412
+        ]
+      },
+      "properties": {
+        "stop_id": "413_01",
+        "stop_ids": [
+          "413_01"
+        ],
+        "stop_name": "大西",
+        "primary_group": "circ",
+        "groups": [
+          "circ",
+          "resv"
+        ],
+        "route_ids": [
+          "30",
+          "31"
+        ],
+        "route_names": [
+          "30桃山鞆渕コース",
+          "【予約】31桃山鞆渕コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.403599,
+          34.273376
+        ]
+      },
+      "properties": {
+        "stop_id": "130_01",
+        "stop_ids": [
+          "130_01"
+        ],
+        "stop_name": "天北",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "11",
+          "12"
+        ],
+        "route_names": [
+          "11川原西脇コース",
+          "12赤尾藤井コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.31276,
+          34.22456
+        ]
+      },
+      "properties": {
+        "stop_id": "534_01",
+        "stop_ids": [
+          "534_01"
+        ],
+        "stop_name": "太平橋西",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "20"
+        ],
+        "route_names": [
+          "20東貴志丸栖コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.31424,
+          34.255247
+        ]
+      },
+      "properties": {
+        "stop_id": "24_01",
+        "stop_ids": [
+          "24_01"
+        ],
+        "stop_name": "宮",
+        "primary_group": "comm",
+        "groups": [
+          "comm"
+        ],
+        "route_ids": [
+          "50",
+          "50B"
+        ],
+        "route_names": [
+          "コミバス 西（左）回りコース",
+          "コミバス 東（右）回りコース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.347954,
+          34.224262
+        ]
+      },
+      "properties": {
+        "stop_id": "315_01",
+        "stop_ids": [
+          "315_01"
+        ],
+        "stop_name": "小林",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "17"
+        ],
+        "route_names": [
+          "17打田貴志川コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.34639,
+          34.22592
+        ]
+      },
+      "properties": {
+        "stop_id": "316_01",
+        "stop_ids": [
+          "316_01"
+        ],
+        "stop_name": "小林西",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "17"
+        ],
+        "route_names": [
+          "17打田貴志川コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.30568,
+          34.22415
+        ]
+      },
+      "properties": {
+        "stop_id": "17_01",
+        "stop_ids": [
+          "17_01"
+        ],
+        "stop_name": "尼寺",
+        "primary_group": "comm",
+        "groups": [
+          "comm"
+        ],
+        "route_ids": [
+          "50",
+          "50B"
+        ],
+        "route_names": [
+          "コミバス 西（左）回りコース",
+          "コミバス 東（右）回りコース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.31048,
+          34.22228
+        ]
+      },
+      "properties": {
+        "stop_id": "535_01",
+        "stop_ids": [
+          "535_01"
+        ],
+        "stop_name": "尼寺出荷場前",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "20"
+        ],
+        "route_names": [
+          "20東貴志丸栖コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.341167,
+          34.22551
+        ]
+      },
+      "properties": {
+        "stop_id": "317_01",
+        "stop_ids": [
+          "317_01",
+          "317_02"
+        ],
+        "stop_name": "尼岡橋",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "17"
+        ],
+        "route_names": [
+          "17打田貴志川コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.351291,
+          34.262537
+        ]
+      },
+      "properties": {
+        "stop_id": "300_01",
+        "stop_ids": [
+          "300_01",
+          "300_02"
+        ],
+        "stop_name": "尾崎北",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "17"
+        ],
+        "route_names": [
+          "17打田貴志川コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.314872,
+          34.204112
+        ]
+      },
+      "properties": {
+        "stop_id": "324_01",
+        "stop_ids": [
+          "324_01"
+        ],
+        "stop_name": "山口団地",
+        "primary_group": "circ",
+        "groups": [
+          "circ",
+          "resv"
+        ],
+        "route_ids": [
+          "20",
+          "32",
+          "33"
+        ],
+        "route_names": [
+          "20東貴志丸栖コース",
+          "32細野貴志川コース",
+          "【予約】33細野貴志川コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.3336,
+          34.19394
+        ]
+      },
+      "properties": {
+        "stop_id": "329_01",
+        "stop_ids": [
+          "329_01"
+        ],
+        "stop_name": "山田ダム",
+        "primary_group": "circ",
+        "groups": [
+          "circ",
+          "resv"
+        ],
+        "route_ids": [
+          "32",
+          "33"
+        ],
+        "route_names": [
+          "32細野貴志川コース",
+          "【予約】33細野貴志川コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.331934,
+          34.262251
+        ]
+      },
+      "properties": {
+        "stop_id": "28_01",
+        "stop_ids": [
+          "28_01"
+        ],
+        "stop_name": "岡田北",
+        "primary_group": "comm",
+        "groups": [
+          "comm"
+        ],
+        "route_ids": [
+          "50",
+          "50B"
+        ],
+        "route_names": [
+          "コミバス 西（左）回りコース",
+          "コミバス 東（右）回りコース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.321028,
+          34.25764
+        ]
+      },
+      "properties": {
+        "stop_id": "26_01",
+        "stop_ids": [
+          "26_01",
+          "26_02"
+        ],
+        "stop_name": "岩出",
+        "primary_group": "comm",
+        "groups": [
+          "comm"
+        ],
+        "route_ids": [
+          "50",
+          "50B"
+        ],
+        "route_names": [
+          "コミバス 西（左）回りコース",
+          "コミバス 東（右）回りコース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.31137,
+          34.25646
+        ]
+      },
+      "properties": {
+        "stop_id": "23_01",
+        "stop_ids": [
+          "23_01"
+        ],
+        "stop_name": "岩出市役所",
+        "primary_group": "comm",
+        "groups": [
+          "comm"
+        ],
+        "route_ids": [
+          "50",
+          "50B"
+        ],
+        "route_names": [
+          "コミバス 西（左）回りコース",
+          "コミバス 東（右）回りコース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.320755,
+          34.254816
+        ]
+      },
+      "properties": {
+        "stop_id": "25_01",
+        "stop_ids": [
+          "25_01"
+        ],
+        "stop_name": "岩出駅",
+        "primary_group": "comm",
+        "groups": [
+          "comm"
+        ],
+        "route_ids": [
+          "50",
+          "50B"
+        ],
+        "route_names": [
+          "コミバス 西（左）回りコース",
+          "コミバス 東（右）回りコース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.297614,
+          34.223897
+        ]
+      },
+      "properties": {
+        "stop_id": "16_01",
+        "stop_ids": [
+          "16_01",
+          "16_02"
+        ],
+        "stop_name": "岸宮",
+        "primary_group": "comm",
+        "groups": [
+          "comm"
+        ],
+        "route_ids": [
+          "50",
+          "50B"
+        ],
+        "route_names": [
+          "コミバス 西（左）回りコース",
+          "コミバス 東（右）回りコース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.29461,
+          34.2229
+        ]
+      },
+      "properties": {
+        "stop_id": "561_01",
+        "stop_ids": [
+          "561_01",
+          "561_02"
+        ],
+        "stop_name": "岸宮サニータウン",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "21"
+        ],
+        "route_names": [
+          "21西貴志コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.296972,
+          34.219064
+        ]
+      },
+      "properties": {
+        "stop_id": "563_01",
+        "stop_ids": [
+          "563_01"
+        ],
+        "stop_name": "岸宮八幡橋",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "21"
+        ],
+        "route_names": [
+          "21西貴志コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.297943,
+          34.222749
+        ]
+      },
+      "properties": {
+        "stop_id": "562_01",
+        "stop_ids": [
+          "562_01"
+        ],
+        "stop_name": "岸宮公民館",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "21"
+        ],
+        "route_names": [
+          "21西貴志コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.28907,
+          34.21002
+        ]
+      },
+      "properties": {
+        "stop_id": "555_01",
+        "stop_ids": [
+          "555_01"
+        ],
+        "stop_name": "峰小児科前",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "21"
+        ],
+        "route_names": [
+          "21西貴志コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.428907,
+          34.29147
+        ]
+      },
+      "properties": {
+        "stop_id": "205_01",
+        "stop_ids": [
+          "205_01"
+        ],
+        "stop_name": "川原保育所前",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "11"
+        ],
+        "route_names": [
+          "11川原西脇コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.425243,
+          34.301115
+        ]
+      },
+      "properties": {
+        "stop_id": "210_01",
+        "stop_ids": [
+          "210_01"
+        ],
+        "stop_name": "川原橋",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "11"
+        ],
+        "route_names": [
+          "11川原西脇コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.42903,
+          34.293922
+        ]
+      },
+      "properties": {
+        "stop_id": "206_01",
+        "stop_ids": [
+          "206_01"
+        ],
+        "stop_name": "川原郵便局前",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "11"
+        ],
+        "route_names": [
+          "11川原西脇コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.342245,
+          34.276714
+        ]
+      },
+      "properties": {
+        "stop_id": "240_01",
+        "stop_ids": [
+          "240_01",
+          "240_02"
+        ],
+        "stop_name": "巡回中三谷",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "15"
+        ],
+        "route_names": [
+          "15三谷コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.327311,
+          34.241058
+        ]
+      },
+      "properties": {
+        "stop_id": "526_01",
+        "stop_ids": [
+          "526_01",
+          "526_02"
+        ],
+        "stop_name": "巡回丸栖北",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "20"
+        ],
+        "route_names": [
+          "20東貴志丸栖コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.376479,
+          34.283176
+        ]
+      },
+      "properties": {
+        "stop_id": "607_01",
+        "stop_ids": [
+          "607_01",
+          "607_02"
+        ],
+        "stop_name": "巡回北勢田",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "14"
+        ],
+        "route_names": [
+          "14北勢田コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.447268,
+          34.279866
+        ]
+      },
+      "properties": {
+        "stop_id": "154_01",
+        "stop_ids": [
+          "154_01"
+        ],
+        "stop_name": "巡回穴伏",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "10"
+        ],
+        "route_names": [
+          "10名手上那賀支所コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.40765,
+          34.2692
+        ]
+      },
+      "properties": {
+        "stop_id": "153_01",
+        "stop_ids": [
+          "153_01"
+        ],
+        "stop_name": "巡回粉河",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "11",
+          "12"
+        ],
+        "route_names": [
+          "11川原西脇コース",
+          "12赤尾藤井コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.37889,
+          34.26117
+        ]
+      },
+      "properties": {
+        "stop_id": "426_01",
+        "stop_ids": [
+          "426_01"
+        ],
+        "stop_name": "巡回黒土",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "15C"
+        ],
+        "route_names": [
+          "16黒土高野コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.355433,
+          34.270267
+        ]
+      },
+      "properties": {
+        "stop_id": "243_01",
+        "stop_ids": [
+          "243_01",
+          "243_02"
+        ],
+        "stop_name": "差熊池",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "15"
+        ],
+        "route_names": [
+          "15三谷コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.351358,
+          34.242061
+        ]
+      },
+      "properties": {
+        "stop_id": "308_01",
+        "stop_ids": [
+          "308_01"
+        ],
+        "stop_name": "市場",
+        "primary_group": "comm",
+        "groups": [
+          "comm",
+          "circ",
+          "resv"
+        ],
+        "route_ids": [
+          "50",
+          "50B",
+          "17",
+          "30",
+          "31"
+        ],
+        "route_names": [
+          "コミバス 西（左）回りコース",
+          "コミバス 東（右）回りコース",
+          "17打田貴志川コース",
+          "30桃山鞆渕コース",
+          "【予約】31桃山鞆渕コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.458203,
+          34.30058
+        ]
+      },
+      "properties": {
+        "stop_id": "112_01",
+        "stop_ids": [
+          "112_01"
+        ],
+        "stop_name": "平野北",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "10"
+        ],
+        "route_names": [
+          "10名手上那賀支所コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.45539,
+          34.29773
+        ]
+      },
+      "properties": {
+        "stop_id": "113_01",
+        "stop_ids": [
+          "113_01"
+        ],
+        "stop_name": "平野南",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "10"
+        ],
+        "route_names": [
+          "10名手上那賀支所コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.417439,
+          34.293602
+        ]
+      },
+      "properties": {
+        "stop_id": "212_01",
+        "stop_ids": [
+          "212_01"
+        ],
+        "stop_name": "広域農道上丹生谷",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "11"
+        ],
+        "route_names": [
+          "11川原西脇コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.388786,
+          34.287927
+        ]
+      },
+      "properties": {
+        "stop_id": "139_01",
+        "stop_ids": [
+          "139_01",
+          "139_02"
+        ],
+        "stop_name": "広域農道北長田",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "12"
+        ],
+        "route_names": [
+          "12赤尾藤井コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.374329,
+          34.269068
+        ]
+      },
+      "properties": {
+        "stop_id": "148_01",
+        "stop_ids": [
+          "148_01",
+          "148_02"
+        ],
+        "stop_name": "広野北",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "12",
+          "13",
+          "14",
+          "15C"
+        ],
+        "route_names": [
+          "12赤尾藤井コース",
+          "13長田竜門コース",
+          "14北勢田コース",
+          "16黒土高野コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.376014,
+          34.240722
+        ]
+      },
+      "properties": {
+        "stop_id": "423_01",
+        "stop_ids": [
+          "423_01"
+        ],
+        "stop_name": "庄前峠",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "15C"
+        ],
+        "route_names": [
+          "16黒土高野コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.422782,
+          34.298589
+        ]
+      },
+      "properties": {
+        "stop_id": "211_01",
+        "stop_ids": [
+          "211_01"
+        ],
+        "stop_name": "庚申前",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "11"
+        ],
+        "route_names": [
+          "11川原西脇コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.431813,
+          34.202871
+        ]
+      },
+      "properties": {
+        "stop_id": "411_01",
+        "stop_ids": [
+          "411_01"
+        ],
+        "stop_name": "彦谷口",
+        "primary_group": "circ",
+        "groups": [
+          "circ",
+          "resv"
+        ],
+        "route_ids": [
+          "30",
+          "31"
+        ],
+        "route_names": [
+          "30桃山鞆渕コース",
+          "【予約】31桃山鞆渕コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.368147,
+          34.258648
+        ]
+      },
+      "properties": {
+        "stop_id": "228_01",
+        "stop_ids": [
+          "228_01",
+          "228_02"
+        ],
+        "stop_name": "打田",
+        "primary_group": "comm",
+        "groups": [
+          "comm",
+          "circ"
+        ],
+        "route_ids": [
+          "50",
+          "50B",
+          "13"
+        ],
+        "route_names": [
+          "コミバス 西（左）回りコース",
+          "コミバス 東（右）回りコース",
+          "13長田竜門コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.368797,
+          34.25671
+        ]
+      },
+      "properties": {
+        "stop_id": "227_01",
+        "stop_ids": [
+          "227_01"
+        ],
+        "stop_name": "打田南",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "13",
+          "15C"
+        ],
+        "route_names": [
+          "13長田竜門コース",
+          "16黒土高野コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.372484,
+          34.263432
+        ]
+      },
+      "properties": {
+        "stop_id": "149_01",
+        "stop_ids": [
+          "149_01",
+          "149_02"
+        ],
+        "stop_name": "打田国道口",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "12",
+          "13",
+          "14",
+          "15C"
+        ],
+        "route_names": [
+          "12赤尾藤井コース",
+          "13長田竜門コース",
+          "14北勢田コース",
+          "16黒土高野コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.364128,
+          34.265357
+        ]
+      },
+      "properties": {
+        "stop_id": "151_01",
+        "stop_ids": [
+          "151_01"
+        ],
+        "stop_name": "打田駅",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "12",
+          "13",
+          "14",
+          "15",
+          "15C",
+          "17"
+        ],
+        "route_names": [
+          "12赤尾藤井コース",
+          "13長田竜門コース",
+          "14北勢田コース",
+          "15三谷コース",
+          "16黒土高野コース",
+          "17打田貴志川コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.362638,
+          34.265846
+        ]
+      },
+      "properties": {
+        "stop_id": "35_01",
+        "stop_ids": [
+          "35_01",
+          "35_02"
+        ],
+        "stop_name": "打田駅西",
+        "primary_group": "comm",
+        "groups": [
+          "comm"
+        ],
+        "route_ids": [
+          "50",
+          "50B"
+        ],
+        "route_names": [
+          "コミバス 西（左）回りコース",
+          "コミバス 東（右）回りコース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.43372,
+          34.21754
+        ]
+      },
+      "properties": {
+        "stop_id": "414_01",
+        "stop_ids": [
+          "414_01"
+        ],
+        "stop_name": "新子",
+        "primary_group": "circ",
+        "groups": [
+          "circ",
+          "resv"
+        ],
+        "route_ids": [
+          "30",
+          "31"
+        ],
+        "route_names": [
+          "30桃山鞆渕コース",
+          "【予約】31桃山鞆渕コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.33471,
+          34.2189
+        ]
+      },
+      "properties": {
+        "stop_id": "319_01",
+        "stop_ids": [
+          "319_01"
+        ],
+        "stop_name": "曽池前",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "17"
+        ],
+        "route_names": [
+          "17打田貴志川コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.3443,
+          34.230529
+        ]
+      },
+      "properties": {
+        "stop_id": "338_01",
+        "stop_ids": [
+          "338_01"
+        ],
+        "stop_name": "最上公民館前",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "17"
+        ],
+        "route_names": [
+          "17打田貴志川コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.343544,
+          34.239052
+        ]
+      },
+      "properties": {
+        "stop_id": "42_01",
+        "stop_ids": [
+          "42_01",
+          "42_02"
+        ],
+        "stop_name": "最上北",
+        "primary_group": "comm",
+        "groups": [
+          "comm"
+        ],
+        "route_ids": [
+          "50",
+          "50B"
+        ],
+        "route_names": [
+          "コミバス 西（左）回りコース",
+          "コミバス 東（右）回りコース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.40739,
+          34.25859
+        ]
+      },
+      "properties": {
+        "stop_id": "218_01",
+        "stop_ids": [
+          "218_01"
+        ],
+        "stop_name": "杉原",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "13"
+        ],
+        "route_names": [
+          "13長田竜門コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.39975,
+          34.2558
+        ]
+      },
+      "properties": {
+        "stop_id": "220_01",
+        "stop_ids": [
+          "220_01"
+        ],
+        "stop_name": "杉原西",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "13"
+        ],
+        "route_names": [
+          "13長田竜門コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.346677,
+          34.277497
+        ]
+      },
+      "properties": {
+        "stop_id": "32_01",
+        "stop_ids": [
+          "32_01",
+          "32_02"
+        ],
+        "stop_name": "東三谷",
+        "primary_group": "comm",
+        "groups": [
+          "comm"
+        ],
+        "route_ids": [
+          "50",
+          "50B"
+        ],
+        "route_names": [
+          "コミバス 西（左）回りコース",
+          "コミバス 東（右）回りコース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.34475,
+          34.26395
+        ]
+      },
+      "properties": {
+        "stop_id": "302_01",
+        "stop_ids": [
+          "302_01"
+        ],
+        "stop_name": "東国分児童公園南",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "17"
+        ],
+        "route_names": [
+          "17打田貴志川コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.433241,
+          34.306225
+        ]
+      },
+      "properties": {
+        "stop_id": "207_01",
+        "stop_ids": [
+          "207_01"
+        ],
+        "stop_name": "東川原",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "11"
+        ],
+        "route_names": [
+          "11川原西脇コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.32481,
+          34.206355
+        ]
+      },
+      "properties": {
+        "stop_id": "506_01",
+        "stop_ids": [
+          "506_01",
+          "506_02"
+        ],
+        "stop_name": "東貴志コミュニティセンター前",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "20"
+        ],
+        "route_names": [
+          "20東貴志丸栖コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.32112,
+          34.20624
+        ]
+      },
+      "properties": {
+        "stop_id": "566_01",
+        "stop_ids": [
+          "566_01"
+        ],
+        "stop_name": "東貴志小学校前",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "20"
+        ],
+        "route_names": [
+          "20東貴志丸栖コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.404839,
+          34.269092
+        ]
+      },
+      "properties": {
+        "stop_id": "603_01",
+        "stop_ids": [
+          "603_01"
+        ],
+        "stop_name": "松源粉河店",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "12",
+          "13"
+        ],
+        "route_names": [
+          "12赤尾藤井コース",
+          "13長田竜門コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.352921,
+          34.28896
+        ]
+      },
+      "properties": {
+        "stop_id": "238_01",
+        "stop_ids": [
+          "238_01",
+          "238_02"
+        ],
+        "stop_name": "枇杷谷",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "15"
+        ],
+        "route_names": [
+          "15三谷コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.446885,
+          34.298945
+        ]
+      },
+      "properties": {
+        "stop_id": "108_01",
+        "stop_ids": [
+          "108_01",
+          "108_02"
+        ],
+        "stop_name": "林ヶ峰",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "10"
+        ],
+        "route_names": [
+          "10名手上那賀支所コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.335584,
+          34.230759
+        ]
+      },
+      "properties": {
+        "stop_id": "44_01",
+        "stop_ids": [
+          "44_01"
+        ],
+        "stop_name": "桃山会館前",
+        "primary_group": "comm",
+        "groups": [
+          "comm"
+        ],
+        "route_ids": [
+          "50",
+          "50B"
+        ],
+        "route_names": [
+          "コミバス 西（左）回りコース",
+          "コミバス 東（右）回りコース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.392716,
+          34.212496
+        ]
+      },
+      "properties": {
+        "stop_id": "407_01",
+        "stop_ids": [
+          "407_01"
+        ],
+        "stop_name": "桃山小学校跡前",
+        "primary_group": "circ",
+        "groups": [
+          "circ",
+          "resv"
+        ],
+        "route_ids": [
+          "30",
+          "31"
+        ],
+        "route_names": [
+          "30桃山鞆渕コース",
+          "【予約】31桃山鞆渕コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.337948,
+          34.221471
+        ]
+      },
+      "properties": {
+        "stop_id": "318_01",
+        "stop_ids": [
+          "318_01",
+          "318_02"
+        ],
+        "stop_name": "桃山第２工業団地",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "17"
+        ],
+        "route_names": [
+          "17打田貴志川コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.34353,
+          34.24839
+        ]
+      },
+      "properties": {
+        "stop_id": "305_01",
+        "stop_ids": [
+          "305_01"
+        ],
+        "stop_name": "桃源郷口",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "17"
+        ],
+        "route_names": [
+          "17打田貴志川コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.35482,
+          34.22354
+        ]
+      },
+      "properties": {
+        "stop_id": "312_01",
+        "stop_ids": [
+          "312_01"
+        ],
+        "stop_name": "桃源郷運動公園下",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "17"
+        ],
+        "route_names": [
+          "17打田貴志川コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.34714,
+          34.24119
+        ]
+      },
+      "properties": {
+        "stop_id": "307_01",
+        "stop_ids": [
+          "307_01"
+        ],
+        "stop_name": "段",
+        "primary_group": "comm",
+        "groups": [
+          "comm",
+          "circ",
+          "resv"
+        ],
+        "route_ids": [
+          "50",
+          "50B",
+          "17",
+          "30",
+          "31"
+        ],
+        "route_names": [
+          "コミバス 西（左）回りコース",
+          "コミバス 東（右）回りコース",
+          "17打田貴志川コース",
+          "30桃山鞆渕コース",
+          "【予約】31桃山鞆渕コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.35952,
+          34.24493
+        ]
+      },
+      "properties": {
+        "stop_id": "41_01",
+        "stop_ids": [
+          "41_01"
+        ],
+        "stop_name": "段新田",
+        "primary_group": "comm",
+        "groups": [
+          "comm"
+        ],
+        "route_ids": [
+          "50",
+          "50B"
+        ],
+        "route_names": [
+          "コミバス 西（左）回りコース",
+          "コミバス 東（右）回りコース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.442283,
+          34.286964
+        ]
+      },
+      "properties": {
+        "stop_id": "117_01",
+        "stop_ids": [
+          "117_01"
+        ],
+        "stop_name": "江川農業会館前",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "10"
+        ],
+        "route_names": [
+          "10名手上那賀支所コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.316316,
+          34.202018
+        ]
+      },
+      "properties": {
+        "stop_id": "325_01",
+        "stop_ids": [
+          "325_01"
+        ],
+        "stop_name": "消防器具庫前",
+        "primary_group": "circ",
+        "groups": [
+          "circ",
+          "resv"
+        ],
+        "route_ids": [
+          "20",
+          "32",
+          "33"
+        ],
+        "route_names": [
+          "20東貴志丸栖コース",
+          "32細野貴志川コース",
+          "【予約】33細野貴志川コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.394476,
+          34.271401
+        ]
+      },
+      "properties": {
+        "stop_id": "605_01",
+        "stop_ids": [
+          "605_01"
+        ],
+        "stop_name": "深田",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "12",
+          "13"
+        ],
+        "route_names": [
+          "12赤尾藤井コース",
+          "13長田竜門コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.391195,
+          34.272003
+        ]
+      },
+      "properties": {
+        "stop_id": "606_01",
+        "stop_ids": [
+          "606_01"
+        ],
+        "stop_name": "深田北",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "12",
+          "13"
+        ],
+        "route_names": [
+          "12赤尾藤井コース",
+          "13長田竜門コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.44555,
+          34.21997
+        ]
+      },
+      "properties": {
+        "stop_id": "415_01",
+        "stop_ids": [
+          "415_01"
+        ],
+        "stop_name": "湯ノ本",
+        "primary_group": "circ",
+        "groups": [
+          "circ",
+          "resv"
+        ],
+        "route_ids": [
+          "30",
+          "31"
+        ],
+        "route_names": [
+          "30桃山鞆渕コース",
+          "【予約】31桃山鞆渕コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.36314,
+          34.22311
+        ]
+      },
+      "properties": {
+        "stop_id": "400_01",
+        "stop_ids": [
+          "400_01"
+        ],
+        "stop_name": "滝の平",
+        "primary_group": "circ",
+        "groups": [
+          "circ",
+          "resv"
+        ],
+        "route_ids": [
+          "30",
+          "31"
+        ],
+        "route_names": [
+          "30桃山鞆渕コース",
+          "【予約】31桃山鞆渕コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.374297,
+          34.21649
+        ]
+      },
+      "properties": {
+        "stop_id": "403_01",
+        "stop_ids": [
+          "403_01"
+        ],
+        "stop_name": "犬の墓",
+        "primary_group": "circ",
+        "groups": [
+          "circ",
+          "resv"
+        ],
+        "route_ids": [
+          "30",
+          "31"
+        ],
+        "route_names": [
+          "30桃山鞆渕コース",
+          "【予約】31桃山鞆渕コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.398063,
+          34.281418
+        ]
+      },
+      "properties": {
+        "stop_id": "135_01",
+        "stop_ids": [
+          "135_01",
+          "135_02"
+        ],
+        "stop_name": "猪の垣",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "12"
+        ],
+        "route_names": [
+          "12赤尾藤井コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.444429,
+          34.288873
+        ]
+      },
+      "properties": {
+        "stop_id": "116_01",
+        "stop_ids": [
+          "116_01"
+        ],
+        "stop_name": "猪岡",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "10"
+        ],
+        "route_names": [
+          "10名手上那賀支所コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.30093,
+          34.21404
+        ]
+      },
+      "properties": {
+        "stop_id": "537_01",
+        "stop_ids": [
+          "537_01"
+        ],
+        "stop_name": "甘露寺前駅",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "20",
+          "21"
+        ],
+        "route_names": [
+          "20東貴志丸栖コース",
+          "21西貴志コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.308004,
+          34.217601
+        ]
+      },
+      "properties": {
+        "stop_id": "518_01",
+        "stop_ids": [
+          "518_01"
+        ],
+        "stop_name": "生涯学習センター",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "20",
+          "21"
+        ],
+        "route_names": [
+          "20東貴志丸栖コース",
+          "21西貴志コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.364368,
+          34.258684
+        ]
+      },
+      "properties": {
+        "stop_id": "50_01",
+        "stop_ids": [
+          "50_01",
+          "50_02"
+        ],
+        "stop_name": "田中小学校前",
+        "primary_group": "comm",
+        "groups": [
+          "comm"
+        ],
+        "route_ids": [
+          "50",
+          "50B"
+        ],
+        "route_names": [
+          "コミバス 西（左）回りコース",
+          "コミバス 東（右）回りコース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.298404,
+          34.215599
+        ]
+      },
+      "properties": {
+        "stop_id": "564_01",
+        "stop_ids": [
+          "564_01"
+        ],
+        "stop_name": "町通橋",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "21"
+        ],
+        "route_names": [
+          "21西貴志コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.357415,
+          34.288965
+        ]
+      },
+      "properties": {
+        "stop_id": "237_01",
+        "stop_ids": [
+          "237_01"
+        ],
+        "stop_name": "登尾",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "14"
+        ],
+        "route_names": [
+          "14北勢田コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.311679,
+          34.225985
+        ]
+      },
+      "properties": {
+        "stop_id": "533_01",
+        "stop_ids": [
+          "533_01"
+        ],
+        "stop_name": "白岩橋東",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "20"
+        ],
+        "route_names": [
+          "20東貴志丸栖コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.364883,
+          34.247587
+        ]
+      },
+      "properties": {
+        "stop_id": "40_01",
+        "stop_ids": [
+          "40_01"
+        ],
+        "stop_name": "百合",
+        "primary_group": "comm",
+        "groups": [
+          "comm"
+        ],
+        "route_ids": [
+          "50",
+          "50B"
+        ],
+        "route_names": [
+          "コミバス 西（左）回りコース",
+          "コミバス 東（右）回りコース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.370594,
+          34.247305
+        ]
+      },
+      "properties": {
+        "stop_id": "39_01",
+        "stop_ids": [
+          "39_01",
+          "39_02"
+        ],
+        "stop_name": "百合山",
+        "primary_group": "comm",
+        "groups": [
+          "comm"
+        ],
+        "route_ids": [
+          "50",
+          "50B"
+        ],
+        "route_names": [
+          "コミバス 西（左）回りコース",
+          "コミバス 東（右）回りコース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.28569,
+          34.2085
+        ]
+      },
+      "properties": {
+        "stop_id": "551_01",
+        "stop_ids": [
+          "551_01"
+        ],
+        "stop_name": "県営住宅北",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "21"
+        ],
+        "route_names": [
+          "21西貴志コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.28488,
+          34.20677
+        ]
+      },
+      "properties": {
+        "stop_id": "550_01",
+        "stop_ids": [
+          "550_01"
+        ],
+        "stop_name": "県営住宅集会所前",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "21"
+        ],
+        "route_names": [
+          "21西貴志コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.31228,
+          34.21399
+        ]
+      },
+      "properties": {
+        "stop_id": "11_01",
+        "stop_ids": [
+          "11_01"
+        ],
+        "stop_name": "神戸",
+        "primary_group": "comm",
+        "groups": [
+          "comm"
+        ],
+        "route_ids": [
+          "50",
+          "50B"
+        ],
+        "route_names": [
+          "コミバス 西（左）回りコース",
+          "コミバス 東（右）回りコース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.365989,
+          34.192753
+        ]
+      },
+      "properties": {
+        "stop_id": "331_01",
+        "stop_ids": [
+          "331_01"
+        ],
+        "stop_name": "神縄掛",
+        "primary_group": "circ",
+        "groups": [
+          "circ",
+          "resv"
+        ],
+        "route_ids": [
+          "32",
+          "33"
+        ],
+        "route_names": [
+          "32細野貴志川コース",
+          "【予約】33細野貴志川コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.364552,
+          34.288113
+        ]
+      },
+      "properties": {
+        "stop_id": "233_01",
+        "stop_ids": [
+          "233_01",
+          "233_02"
+        ],
+        "stop_name": "神領北",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "14"
+        ],
+        "route_names": [
+          "14北勢田コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.437895,
+          34.28978
+        ]
+      },
+      "properties": {
+        "stop_id": "105_01",
+        "stop_ids": [
+          "105_01",
+          "105_02"
+        ],
+        "stop_name": "福垣内",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "10"
+        ],
+        "route_names": [
+          "10名手上那賀支所コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.405745,
+          34.275748
+        ]
+      },
+      "properties": {
+        "stop_id": "132_01",
+        "stop_ids": [
+          "132_01",
+          "132_02"
+        ],
+        "stop_name": "秋葉前",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "11",
+          "12"
+        ],
+        "route_names": [
+          "11川原西脇コース",
+          "12赤尾藤井コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.408654,
+          34.278797
+        ]
+      },
+      "properties": {
+        "stop_id": "215_01",
+        "stop_ids": [
+          "215_01"
+        ],
+        "stop_name": "秋葉台",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "11"
+        ],
+        "route_names": [
+          "11川原西脇コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.370898,
+          34.249735
+        ]
+      },
+      "properties": {
+        "stop_id": "226_01",
+        "stop_ids": [
+          "226_01"
+        ],
+        "stop_name": "窪",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "13",
+          "15C"
+        ],
+        "route_names": [
+          "13長田竜門コース",
+          "16黒土高野コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.403438,
+          34.257375
+        ]
+      },
+      "properties": {
+        "stop_id": "219_01",
+        "stop_ids": [
+          "219_01"
+        ],
+        "stop_name": "竜門小学校東",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "13"
+        ],
+        "route_names": [
+          "13長田竜門コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.410062,
+          34.261404
+        ]
+      },
+      "properties": {
+        "stop_id": "245_01",
+        "stop_ids": [
+          "245_01"
+        ],
+        "stop_name": "竜門橋南詰",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "13"
+        ],
+        "route_names": [
+          "13長田竜門コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.324986,
+          34.195401
+        ]
+      },
+      "properties": {
+        "stop_id": "327_01",
+        "stop_ids": [
+          "327_01"
+        ],
+        "stop_name": "篭池前",
+        "primary_group": "circ",
+        "groups": [
+          "circ",
+          "resv"
+        ],
+        "route_ids": [
+          "32",
+          "33"
+        ],
+        "route_names": [
+          "32細野貴志川コース",
+          "【予約】33細野貴志川コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.403657,
+          34.278061
+        ]
+      },
+      "properties": {
+        "stop_id": "133_01",
+        "stop_ids": [
+          "133_01"
+        ],
+        "stop_name": "粉河寺",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "12"
+        ],
+        "route_names": [
+          "12赤尾藤井コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.402356,
+          34.279741
+        ]
+      },
+      "properties": {
+        "stop_id": "134_01",
+        "stop_ids": [
+          "134_01",
+          "134_02"
+        ],
+        "stop_name": "粉河寺西",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "12"
+        ],
+        "route_names": [
+          "12赤尾藤井コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.404895,
+          34.271142
+        ]
+      },
+      "properties": {
+        "stop_id": "129_01",
+        "stop_ids": [
+          "129_01",
+          "129_02"
+        ],
+        "stop_name": "粉河駅",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "11",
+          "12"
+        ],
+        "route_names": [
+          "11川原西脇コース",
+          "12赤尾藤井コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.363309,
+          34.269563
+        ]
+      },
+      "properties": {
+        "stop_id": "152_01",
+        "stop_ids": [
+          "152_01"
+        ],
+        "stop_name": "紀の川市役所",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "12",
+          "13",
+          "14",
+          "15C",
+          "17"
+        ],
+        "route_names": [
+          "12赤尾藤井コース",
+          "13長田竜門コース",
+          "14北勢田コース",
+          "16黒土高野コース",
+          "17打田貴志川コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.362321,
+          34.269012
+        ]
+      },
+      "properties": {
+        "stop_id": "244_01",
+        "stop_ids": [
+          "244_01",
+          "244_02"
+        ],
+        "stop_name": "紀の川市役所前",
+        "primary_group": "comm",
+        "groups": [
+          "comm",
+          "circ"
+        ],
+        "route_ids": [
+          "50",
+          "50B",
+          "15"
+        ],
+        "route_names": [
+          "コミバス 西（左）回りコース",
+          "コミバス 東（右）回りコース",
+          "15三谷コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.35082,
+          34.23919
+        ]
+      },
+      "properties": {
+        "stop_id": "309_01",
+        "stop_ids": [
+          "309_01"
+        ],
+        "stop_name": "紀の川市桃山支所",
+        "primary_group": "comm",
+        "groups": [
+          "comm",
+          "circ",
+          "resv"
+        ],
+        "route_ids": [
+          "50",
+          "50B",
+          "17",
+          "30",
+          "31"
+        ],
+        "route_names": [
+          "コミバス 西（左）回りコース",
+          "コミバス 東（右）回りコース",
+          "17打田貴志川コース",
+          "30桃山鞆渕コース",
+          "【予約】31桃山鞆渕コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.41105,
+          34.26779
+        ]
+      },
+      "properties": {
+        "stop_id": "127_01",
+        "stop_ids": [
+          "127_01"
+        ],
+        "stop_name": "紀の川市粉河支所・粉河ふるさとセンター",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "11",
+          "13"
+        ],
+        "route_names": [
+          "11川原西脇コース",
+          "13長田竜門コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.31405,
+          34.21852
+        ]
+      },
+      "properties": {
+        "stop_id": "322_01",
+        "stop_ids": [
+          "322_01",
+          "322_02"
+        ],
+        "stop_name": "紀の川市貴志川支所",
+        "primary_group": "comm",
+        "groups": [
+          "comm",
+          "circ",
+          "resv"
+        ],
+        "route_ids": [
+          "50",
+          "50B",
+          "17",
+          "20",
+          "21",
+          "32",
+          "33"
+        ],
+        "route_names": [
+          "コミバス 西（左）回りコース",
+          "コミバス 東（右）回りコース",
+          "17打田貴志川コース",
+          "20東貴志丸栖コース",
+          "21西貴志コース",
+          "32細野貴志川コース",
+          "【予約】33細野貴志川コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.436122,
+          34.272479
+        ]
+      },
+      "properties": {
+        "stop_id": "100_01",
+        "stop_ids": [
+          "100_01"
+        ],
+        "stop_name": "紀の川市那賀支所",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "10",
+          "11"
+        ],
+        "route_names": [
+          "10名手上那賀支所コース",
+          "11川原西脇コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.312305,
+          34.214045
+        ]
+      },
+      "properties": {
+        "stop_id": "516_01",
+        "stop_ids": [
+          "516_01",
+          "516_02"
+        ],
+        "stop_name": "紀陽銀行前",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "21"
+        ],
+        "route_names": [
+          "21西貴志コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.42155,
+          34.1887
+        ]
+      },
+      "properties": {
+        "stop_id": "336_01",
+        "stop_ids": [
+          "336_01"
+        ],
+        "stop_name": "細野キャンプ場前",
+        "primary_group": "circ",
+        "groups": [
+          "circ",
+          "resv"
+        ],
+        "route_ids": [
+          "32",
+          "33"
+        ],
+        "route_names": [
+          "32細野貴志川コース",
+          "【予約】33細野貴志川コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.429639,
+          34.211028
+        ]
+      },
+      "properties": {
+        "stop_id": "410_01",
+        "stop_ids": [
+          "410_01"
+        ],
+        "stop_name": "細野口",
+        "primary_group": "circ",
+        "groups": [
+          "circ",
+          "resv"
+        ],
+        "route_ids": [
+          "30",
+          "31"
+        ],
+        "route_names": [
+          "30桃山鞆渕コース",
+          "【予約】31桃山鞆渕コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.288253,
+          34.211981
+        ]
+      },
+      "properties": {
+        "stop_id": "554_01",
+        "stop_ids": [
+          "554_01"
+        ],
+        "stop_name": "自然林公園",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "21"
+        ],
+        "route_names": [
+          "21西貴志コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.313287,
+          34.247576
+        ]
+      },
+      "properties": {
+        "stop_id": "21_01",
+        "stop_ids": [
+          "21_01",
+          "21_02"
+        ],
+        "stop_name": "船戸山",
+        "primary_group": "comm",
+        "groups": [
+          "comm"
+        ],
+        "route_ids": [
+          "50",
+          "50B"
+        ],
+        "route_names": [
+          "コミバス 西（左）回りコース",
+          "コミバス 東（右）回りコース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.310192,
+          34.248591
+        ]
+      },
+      "properties": {
+        "stop_id": "22_01",
+        "stop_ids": [
+          "22_01",
+          "22_02"
+        ],
+        "stop_name": "船戸跨線橋北詰",
+        "primary_group": "comm",
+        "groups": [
+          "comm"
+        ],
+        "route_ids": [
+          "50",
+          "50B"
+        ],
+        "route_names": [
+          "コミバス 西（左）回りコース",
+          "コミバス 東（右）回りコース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.28888,
+          34.206857
+        ]
+      },
+      "properties": {
+        "stop_id": "549_01",
+        "stop_ids": [
+          "549_01"
+        ],
+        "stop_name": "芦池",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "21"
+        ],
+        "route_names": [
+          "21西貴志コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.41013,
+          34.25957
+        ]
+      },
+      "properties": {
+        "stop_id": "217_01",
+        "stop_ids": [
+          "217_01"
+        ],
+        "stop_name": "荒見",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "13"
+        ],
+        "route_names": [
+          "13長田竜門コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.41846,
+          34.26064
+        ]
+      },
+      "properties": {
+        "stop_id": "236_01",
+        "stop_ids": [
+          "236_01"
+        ],
+        "stop_name": "荒見中",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "13"
+        ],
+        "route_names": [
+          "13長田竜門コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.422368,
+          34.262417
+        ]
+      },
+      "properties": {
+        "stop_id": "125_01",
+        "stop_ids": [
+          "125_01",
+          "125_02"
+        ],
+        "stop_name": "荒見東",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "11"
+        ],
+        "route_names": [
+          "11川原西脇コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.44072,
+          34.30616
+        ]
+      },
+      "properties": {
+        "stop_id": "156_01",
+        "stop_ids": [
+          "156_01"
+        ],
+        "stop_name": "葛谷",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "10"
+        ],
+        "route_names": [
+          "10名手上那賀支所コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.397521,
+          34.286
+        ]
+      },
+      "properties": {
+        "stop_id": "136_01",
+        "stop_ids": [
+          "136_01"
+        ],
+        "stop_name": "藤井",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "12"
+        ],
+        "route_names": [
+          "12赤尾藤井コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.397963,
+          34.289412
+        ]
+      },
+      "properties": {
+        "stop_id": "137_01",
+        "stop_ids": [
+          "137_01"
+        ],
+        "stop_name": "藤井北",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "12"
+        ],
+        "route_names": [
+          "12赤尾藤井コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.426142,
+          34.271088
+        ]
+      },
+      "properties": {
+        "stop_id": "601_01",
+        "stop_ids": [
+          "601_01"
+        ],
+        "stop_name": "藤崎",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "11"
+        ],
+        "route_names": [
+          "11川原西脇コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.383001,
+          34.194287
+        ]
+      },
+      "properties": {
+        "stop_id": "333_01",
+        "stop_ids": [
+          "333_01"
+        ],
+        "stop_name": "蛍の里",
+        "primary_group": "circ",
+        "groups": [
+          "circ",
+          "resv"
+        ],
+        "route_ids": [
+          "32",
+          "33"
+        ],
+        "route_names": [
+          "32細野貴志川コース",
+          "【予約】33細野貴志川コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.33842,
+          34.27726
+        ]
+      },
+      "properties": {
+        "stop_id": "239_01",
+        "stop_ids": [
+          "239_01",
+          "239_02"
+        ],
+        "stop_name": "西三谷",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "15"
+        ],
+        "route_names": [
+          "15三谷コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.335242,
+          34.257204
+        ]
+      },
+      "properties": {
+        "stop_id": "29_01",
+        "stop_ids": [
+          "29_01",
+          "29_02"
+        ],
+        "stop_name": "西井阪",
+        "primary_group": "comm",
+        "groups": [
+          "comm"
+        ],
+        "route_ids": [
+          "50",
+          "50B"
+        ],
+        "route_names": [
+          "コミバス 西（左）回りコース",
+          "コミバス 東（右）回りコース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.431116,
+          34.273574
+        ]
+      },
+      "properties": {
+        "stop_id": "102_01",
+        "stop_ids": [
+          "102_01"
+        ],
+        "stop_name": "西元町",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "10",
+          "11"
+        ],
+        "route_names": [
+          "10名手上那賀支所コース",
+          "11川原西脇コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.290184,
+          34.21874
+        ]
+      },
+      "properties": {
+        "stop_id": "558_01",
+        "stop_ids": [
+          "558_01"
+        ],
+        "stop_name": "西山丹生橋",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "21"
+        ],
+        "route_names": [
+          "21西貴志コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.292265,
+          34.22048
+        ]
+      },
+      "properties": {
+        "stop_id": "15_01",
+        "stop_ids": [
+          "15_01",
+          "15_02"
+        ],
+        "stop_name": "西山丹生脇",
+        "primary_group": "comm",
+        "groups": [
+          "comm"
+        ],
+        "route_ids": [
+          "50",
+          "50B"
+        ],
+        "route_names": [
+          "コミバス 西（左）回りコース",
+          "コミバス 東（右）回りコース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.292792,
+          34.211145
+        ]
+      },
+      "properties": {
+        "stop_id": "14_01",
+        "stop_ids": [
+          "14_01",
+          "14_02"
+        ],
+        "stop_name": "西山口",
+        "primary_group": "comm",
+        "groups": [
+          "comm"
+        ],
+        "route_ids": [
+          "50",
+          "50B"
+        ],
+        "route_names": [
+          "コミバス 西（左）回りコース",
+          "コミバス 東（右）回りコース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.291442,
+          34.209967
+        ]
+      },
+      "properties": {
+        "stop_id": "557_01",
+        "stop_ids": [
+          "557_01",
+          "557_02"
+        ],
+        "stop_name": "西山口駅前",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "21"
+        ],
+        "route_names": [
+          "21西貴志コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.430515,
+          34.309194
+        ]
+      },
+      "properties": {
+        "stop_id": "208_01",
+        "stop_ids": [
+          "208_01"
+        ],
+        "stop_name": "西川原",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "11"
+        ],
+        "route_names": [
+          "11川原西脇コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.436089,
+          34.26195
+        ]
+      },
+      "properties": {
+        "stop_id": "123_01",
+        "stop_ids": [
+          "123_01"
+        ],
+        "stop_name": "西脇",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "11"
+        ],
+        "route_names": [
+          "11川原西脇コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.437987,
+          34.263631
+        ]
+      },
+      "properties": {
+        "stop_id": "122_01",
+        "stop_ids": [
+          "122_01"
+        ],
+        "stop_name": "西脇グリーンタウン前",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "11"
+        ],
+        "route_names": [
+          "11川原西脇コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.432854,
+          34.262167
+        ]
+      },
+      "properties": {
+        "stop_id": "124_01",
+        "stop_ids": [
+          "124_01"
+        ],
+        "stop_name": "西脇西",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "11"
+        ],
+        "route_names": [
+          "11川原西脇コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.372542,
+          34.254218
+        ]
+      },
+      "properties": {
+        "stop_id": "38_01",
+        "stop_ids": [
+          "38_01",
+          "38_02"
+        ],
+        "stop_name": "西行法師像前",
+        "primary_group": "comm",
+        "groups": [
+          "comm"
+        ],
+        "route_ids": [
+          "50",
+          "50B"
+        ],
+        "route_names": [
+          "コミバス 西（左）回りコース",
+          "コミバス 東（右）回りコース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.297602,
+          34.213823
+        ]
+      },
+      "properties": {
+        "stop_id": "12_01",
+        "stop_ids": [
+          "12_01",
+          "12_02"
+        ],
+        "stop_name": "西貴志コミュニティセンター",
+        "primary_group": "comm",
+        "groups": [
+          "comm"
+        ],
+        "route_ids": [
+          "50",
+          "50B"
+        ],
+        "route_names": [
+          "コミバス 西（左）回りコース",
+          "コミバス 東（右）回りコース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.298732,
+          34.212816
+        ]
+      },
+      "properties": {
+        "stop_id": "545_01",
+        "stop_ids": [
+          "545_01"
+        ],
+        "stop_name": "西貴志コミュニティセンター南",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "21"
+        ],
+        "route_names": [
+          "21西貴志コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.438932,
+          34.285766
+        ]
+      },
+      "properties": {
+        "stop_id": "118_01",
+        "stop_ids": [
+          "118_01"
+        ],
+        "stop_name": "西野山北",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "10"
+        ],
+        "route_names": [
+          "10名手上那賀支所コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.332643,
+          34.220896
+        ]
+      },
+      "properties": {
+        "stop_id": "46_01",
+        "stop_ids": [
+          "46_01"
+        ],
+        "stop_name": "調月南部",
+        "primary_group": "comm",
+        "groups": [
+          "comm"
+        ],
+        "route_ids": [
+          "50",
+          "50B"
+        ],
+        "route_names": [
+          "コミバス 西（左）回りコース",
+          "コミバス 東（右）回りコース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.33328,
+          34.22594
+        ]
+      },
+      "properties": {
+        "stop_id": "45_01",
+        "stop_ids": [
+          "45_01"
+        ],
+        "stop_name": "調月小学校前",
+        "primary_group": "comm",
+        "groups": [
+          "comm"
+        ],
+        "route_ids": [
+          "50",
+          "50B"
+        ],
+        "route_names": [
+          "コミバス 西（左）回りコース",
+          "コミバス 東（右）回りコース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.32856,
+          34.19355
+        ]
+      },
+      "properties": {
+        "stop_id": "328_01",
+        "stop_ids": [
+          "328_01"
+        ],
+        "stop_name": "貴志川スポーツ公園前",
+        "primary_group": "circ",
+        "groups": [
+          "circ",
+          "resv"
+        ],
+        "route_ids": [
+          "32",
+          "33"
+        ],
+        "route_names": [
+          "32細野貴志川コース",
+          "【予約】33細野貴志川コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.30877,
+          34.217466
+        ]
+      },
+      "properties": {
+        "stop_id": "536_01",
+        "stop_ids": [
+          "536_01"
+        ],
+        "stop_name": "貴志川中学校前",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "20"
+        ],
+        "route_names": [
+          "20東貴志丸栖コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.326994,
+          34.213564
+        ]
+      },
+      "properties": {
+        "stop_id": "320_01",
+        "stop_ids": [
+          "320_01",
+          "320_02",
+          "320_03",
+          "320_04"
+        ],
+        "stop_name": "貴志川大橋東詰",
+        "primary_group": "comm",
+        "groups": [
+          "comm",
+          "circ"
+        ],
+        "route_ids": [
+          "50",
+          "50B",
+          "17",
+          "20"
+        ],
+        "route_names": [
+          "コミバス 西（左）回りコース",
+          "コミバス 東（右）回りコース",
+          "17打田貴志川コース",
+          "20東貴志丸栖コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.31353,
+          34.21503
+        ]
+      },
+      "properties": {
+        "stop_id": "538_01",
+        "stop_ids": [
+          "538_01",
+          "538_02"
+        ],
+        "stop_name": "貴志川郵便局前",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "20",
+          "21"
+        ],
+        "route_names": [
+          "20東貴志丸栖コース",
+          "21西貴志コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.305151,
+          34.215398
+        ]
+      },
+      "properties": {
+        "stop_id": "517_01",
+        "stop_ids": [
+          "517_01",
+          "517_02",
+          "517_03"
+        ],
+        "stop_name": "貴志川高校前",
+        "primary_group": "comm",
+        "groups": [
+          "comm",
+          "circ"
+        ],
+        "route_ids": [
+          "50",
+          "50B",
+          "20",
+          "21"
+        ],
+        "route_names": [
+          "コミバス 西（左）回りコース",
+          "コミバス 東（右）回りコース",
+          "20東貴志丸栖コース",
+          "21西貴志コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.327616,
+          34.216254
+        ]
+      },
+      "properties": {
+        "stop_id": "503_01",
+        "stop_ids": [
+          "503_01"
+        ],
+        "stop_name": "貴志橋東詰",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "20"
+        ],
+        "route_names": [
+          "20東貴志丸栖コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.312221,
+          34.209258
+        ]
+      },
+      "properties": {
+        "stop_id": "323_01",
+        "stop_ids": [
+          "323_01",
+          "323_02"
+        ],
+        "stop_name": "貴志駅",
+        "primary_group": "circ",
+        "groups": [
+          "circ",
+          "resv"
+        ],
+        "route_ids": [
+          "17",
+          "32",
+          "33"
+        ],
+        "route_names": [
+          "17打田貴志川コース",
+          "32細野貴志川コース",
+          "【予約】33細野貴志川コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.312759,
+          34.209226
+        ]
+      },
+      "properties": {
+        "stop_id": "49_01",
+        "stop_ids": [
+          "49_01",
+          "49_02"
+        ],
+        "stop_name": "貴志駅下",
+        "primary_group": "comm",
+        "groups": [
+          "comm"
+        ],
+        "route_ids": [
+          "50",
+          "50B"
+        ],
+        "route_names": [
+          "コミバス 西（左）回りコース",
+          "コミバス 東（右）回りコース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.312215,
+          34.209275
+        ]
+      },
+      "properties": {
+        "stop_id": "515_01",
+        "stop_ids": [
+          "515_01",
+          "515_02"
+        ],
+        "stop_name": "貴志駅前",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "20",
+          "21"
+        ],
+        "route_names": [
+          "20東貴志丸栖コース",
+          "21西貴志コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.381894,
+          34.272406
+        ]
+      },
+      "properties": {
+        "stop_id": "146_01",
+        "stop_ids": [
+          "146_01"
+        ],
+        "stop_name": "赤尾",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "12"
+        ],
+        "route_names": [
+          "12赤尾藤井コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.380006,
+          34.270459
+        ]
+      },
+      "properties": {
+        "stop_id": "147_01",
+        "stop_ids": [
+          "147_01"
+        ],
+        "stop_name": "赤尾南",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "12",
+          "13"
+        ],
+        "route_names": [
+          "12赤尾藤井コース",
+          "13長田竜門コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.319665,
+          34.231163
+        ]
+      },
+      "properties": {
+        "stop_id": "531_01",
+        "stop_ids": [
+          "531_01",
+          "531_02"
+        ],
+        "stop_name": "農免丸栖西",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "20"
+        ],
+        "route_names": [
+          "20東貴志丸栖コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.316345,
+          34.229
+        ]
+      },
+      "properties": {
+        "stop_id": "532_01",
+        "stop_ids": [
+          "532_01",
+          "532_02"
+        ],
+        "stop_name": "農免北山",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "20"
+        ],
+        "route_names": [
+          "20東貴志丸栖コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.322023,
+          34.197553
+        ]
+      },
+      "properties": {
+        "stop_id": "326_01",
+        "stop_ids": [
+          "326_01"
+        ],
+        "stop_name": "農業試験場入口",
+        "primary_group": "circ",
+        "groups": [
+          "circ",
+          "resv"
+        ],
+        "route_ids": [
+          "32",
+          "33"
+        ],
+        "route_names": [
+          "32細野貴志川コース",
+          "【予約】33細野貴志川コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.40431,
+          34.274619
+        ]
+      },
+      "properties": {
+        "stop_id": "131_01",
+        "stop_ids": [
+          "131_01"
+        ],
+        "stop_name": "這上",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "11",
+          "12"
+        ],
+        "route_names": [
+          "11川原西脇コース",
+          "12赤尾藤井コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.38487,
+          34.249362
+        ]
+      },
+      "properties": {
+        "stop_id": "224_01",
+        "stop_ids": [
+          "224_01"
+        ],
+        "stop_name": "遠方東",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "13"
+        ],
+        "route_names": [
+          "13長田竜門コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.387844,
+          34.250419
+        ]
+      },
+      "properties": {
+        "stop_id": "223_01",
+        "stop_ids": [
+          "223_01"
+        ],
+        "stop_name": "遠方橋",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "13"
+        ],
+        "route_names": [
+          "13長田竜門コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.379229,
+          34.248775
+        ]
+      },
+      "properties": {
+        "stop_id": "225_01",
+        "stop_ids": [
+          "225_01"
+        ],
+        "stop_name": "遠方西",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "13"
+        ],
+        "route_names": [
+          "13長田竜門コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.438625,
+          34.278925
+        ]
+      },
+      "properties": {
+        "stop_id": "103_01",
+        "stop_ids": [
+          "103_01",
+          "103_02"
+        ],
+        "stop_name": "那賀中学校前",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "10"
+        ],
+        "route_names": [
+          "10名手上那賀支所コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.36595,
+          34.26279
+        ]
+      },
+      "properties": {
+        "stop_id": "150_01",
+        "stop_ids": [
+          "150_01"
+        ],
+        "stop_name": "那賀病院",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "12",
+          "13",
+          "14",
+          "15",
+          "15C",
+          "17"
+        ],
+        "route_names": [
+          "12赤尾藤井コース",
+          "13長田竜門コース",
+          "14北勢田コース",
+          "15三谷コース",
+          "16黒土高野コース",
+          "17打田貴志川コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.4305,
+          34.275001
+        ]
+      },
+      "properties": {
+        "stop_id": "200_01",
+        "stop_ids": [
+          "200_01"
+        ],
+        "stop_name": "那賀総合センター前",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "10",
+          "11"
+        ],
+        "route_names": [
+          "10名手上那賀支所コース",
+          "11川原西脇コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.323433,
+          34.260136
+        ]
+      },
+      "properties": {
+        "stop_id": "27_01",
+        "stop_ids": [
+          "27_01",
+          "27_02"
+        ],
+        "stop_name": "那賀総合庁舎前",
+        "primary_group": "comm",
+        "groups": [
+          "comm"
+        ],
+        "route_ids": [
+          "50",
+          "50B"
+        ],
+        "route_names": [
+          "コミバス 西（左）回りコース",
+          "コミバス 東（右）回りコース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.370886,
+          34.287958
+        ]
+      },
+      "properties": {
+        "stop_id": "608_01",
+        "stop_ids": [
+          "608_01",
+          "608_02"
+        ],
+        "stop_name": "重行",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "14"
+        ],
+        "route_names": [
+          "14北勢田コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.379103,
+          34.193106
+        ]
+      },
+      "properties": {
+        "stop_id": "332_01",
+        "stop_ids": [
+          "332_01"
+        ],
+        "stop_name": "野田原集会所前",
+        "primary_group": "circ",
+        "groups": [
+          "circ",
+          "resv"
+        ],
+        "route_ids": [
+          "32",
+          "33"
+        ],
+        "route_names": [
+          "32細野貴志川コース",
+          "【予約】33細野貴志川コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.354656,
+          34.198456
+        ]
+      },
+      "properties": {
+        "stop_id": "330_01",
+        "stop_ids": [
+          "330_01"
+        ],
+        "stop_name": "銚子ノ口集会所前",
+        "primary_group": "circ",
+        "groups": [
+          "circ",
+          "resv"
+        ],
+        "route_ids": [
+          "32",
+          "33"
+        ],
+        "route_names": [
+          "32細野貴志川コース",
+          "【予約】33細野貴志川コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.30504,
+          34.20427
+        ]
+      },
+      "properties": {
+        "stop_id": "567_01",
+        "stop_ids": [
+          "567_01"
+        ],
+        "stop_name": "長原南第二自治会館前",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "21"
+        ],
+        "route_names": [
+          "21西貴志コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.304074,
+          34.206537
+        ]
+      },
+      "properties": {
+        "stop_id": "543_01",
+        "stop_ids": [
+          "543_01"
+        ],
+        "stop_name": "長原南集会所前",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "21"
+        ],
+        "route_names": [
+          "21西貴志コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.29288,
+          34.209605
+        ]
+      },
+      "properties": {
+        "stop_id": "548_01",
+        "stop_ids": [
+          "548_01"
+        ],
+        "stop_name": "長山出荷場",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "21"
+        ],
+        "route_names": [
+          "21西貴志コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.287443,
+          34.20755
+        ]
+      },
+      "properties": {
+        "stop_id": "13_01",
+        "stop_ids": [
+          "13_01"
+        ],
+        "stop_name": "長山団地",
+        "primary_group": "comm",
+        "groups": [
+          "comm"
+        ],
+        "route_ids": [
+          "50",
+          "50B"
+        ],
+        "route_names": [
+          "コミバス 西（左）回りコース",
+          "コミバス 東（右）回りコース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.29597,
+          34.211217
+        ]
+      },
+      "properties": {
+        "stop_id": "546_01",
+        "stop_ids": [
+          "546_01"
+        ],
+        "stop_name": "長山東畑",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "21"
+        ],
+        "route_names": [
+          "21西貴志コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.294165,
+          34.210182
+        ]
+      },
+      "properties": {
+        "stop_id": "547_01",
+        "stop_ids": [
+          "547_01"
+        ],
+        "stop_name": "長山東部中",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "21"
+        ],
+        "route_names": [
+          "21西貴志コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.395572,
+          34.267885
+        ]
+      },
+      "properties": {
+        "stop_id": "604_01",
+        "stop_ids": [
+          "604_01",
+          "604_02"
+        ],
+        "stop_name": "長田",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "12",
+          "13"
+        ],
+        "route_names": [
+          "12赤尾藤井コース",
+          "13長田竜門コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.43858,
+          34.281621
+        ]
+      },
+      "properties": {
+        "stop_id": "104_01",
+        "stop_ids": [
+          "104_01",
+          "104_02"
+        ],
+        "stop_name": "青洲の里前",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "10"
+        ],
+        "route_names": [
+          "10名手上那賀支所コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.45422,
+          34.22198
+        ]
+      },
+      "properties": {
+        "stop_id": "416_01",
+        "stop_ids": [
+          "416_01"
+        ],
+        "stop_name": "鞆渕保育所前",
+        "primary_group": "circ",
+        "groups": [
+          "circ",
+          "resv"
+        ],
+        "route_ids": [
+          "30",
+          "31"
+        ],
+        "route_names": [
+          "30桃山鞆渕コース",
+          "【予約】31桃山鞆渕コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.45971,
+          34.21948
+        ]
+      },
+      "properties": {
+        "stop_id": "418_01",
+        "stop_ids": [
+          "418_01"
+        ],
+        "stop_name": "鞆渕八幡前",
+        "primary_group": "circ",
+        "groups": [
+          "circ",
+          "resv"
+        ],
+        "route_ids": [
+          "30",
+          "31"
+        ],
+        "route_names": [
+          "30桃山鞆渕コース",
+          "【予約】31桃山鞆渕コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.44378,
+          34.21924
+        ]
+      },
+      "properties": {
+        "stop_id": "427_01",
+        "stop_ids": [
+          "427_01"
+        ],
+        "stop_name": "鞆渕出張所・鞆渕診療所",
+        "primary_group": "circ",
+        "groups": [
+          "circ",
+          "resv"
+        ],
+        "route_ids": [
+          "30",
+          "31"
+        ],
+        "route_names": [
+          "30桃山鞆渕コース",
+          "【予約】31桃山鞆渕コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.456561,
+          34.218489
+        ]
+      },
+      "properties": {
+        "stop_id": "417_01",
+        "stop_ids": [
+          "417_01"
+        ],
+        "stop_name": "鞆渕駐在所前",
+        "primary_group": "circ",
+        "groups": [
+          "circ",
+          "resv"
+        ],
+        "route_ids": [
+          "30",
+          "31"
+        ],
+        "route_names": [
+          "30桃山鞆渕コース",
+          "【予約】31桃山鞆渕コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.39721,
+          34.25382
+        ]
+      },
+      "properties": {
+        "stop_id": "221_01",
+        "stop_ids": [
+          "221_01"
+        ],
+        "stop_name": "風市",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "13"
+        ],
+        "route_names": [
+          "13長田竜門コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.394022,
+          34.253191
+        ]
+      },
+      "properties": {
+        "stop_id": "222_01",
+        "stop_ids": [
+          "222_01"
+        ],
+        "stop_name": "風市西",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "13"
+        ],
+        "route_names": [
+          "13長田竜門コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.430033,
+          34.286531
+        ]
+      },
+      "properties": {
+        "stop_id": "203_01",
+        "stop_ids": [
+          "203_01"
+        ],
+        "stop_name": "馬宿",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "11"
+        ],
+        "route_names": [
+          "11川原西脇コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.42112,
+          34.21315
+        ]
+      },
+      "properties": {
+        "stop_id": "409_01",
+        "stop_ids": [
+          "409_01"
+        ],
+        "stop_name": "高原",
+        "primary_group": "circ",
+        "groups": [
+          "circ",
+          "resv"
+        ],
+        "route_ids": [
+          "30",
+          "31"
+        ],
+        "route_names": [
+          "30桃山鞆渕コース",
+          "【予約】31桃山鞆渕コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.320637,
+          34.203
+        ]
+      },
+      "properties": {
+        "stop_id": "512_01",
+        "stop_ids": [
+          "512_01",
+          "512_02",
+          "512_03"
+        ],
+        "stop_name": "高尾",
+        "primary_group": "comm",
+        "groups": [
+          "comm",
+          "circ"
+        ],
+        "route_ids": [
+          "50",
+          "50B",
+          "20"
+        ],
+        "route_names": [
+          "コミバス 西（左）回りコース",
+          "コミバス 東（右）回りコース",
+          "20東貴志丸栖コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.334553,
+          34.235813
+        ]
+      },
+      "properties": {
+        "stop_id": "525_01",
+        "stop_ids": [
+          "525_01"
+        ],
+        "stop_name": "高島橋",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "20"
+        ],
+        "route_names": [
+          "20東貴志丸栖コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.337714,
+          34.235057
+        ]
+      },
+      "properties": {
+        "stop_id": "43_01",
+        "stop_ids": [
+          "43_01",
+          "43_02"
+        ],
+        "stop_name": "高嶋",
+        "primary_group": "comm",
+        "groups": [
+          "comm"
+        ],
+        "route_ids": [
+          "50",
+          "50B"
+        ],
+        "route_names": [
+          "コミバス 西（左）回りコース",
+          "コミバス 東（右）回りコース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.34636,
+          34.26979
+        ]
+      },
+      "properties": {
+        "stop_id": "242_01",
+        "stop_ids": [
+          "242_01"
+        ],
+        "stop_name": "高畝団地前",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "15"
+        ],
+        "route_names": [
+          "15三谷コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.378281,
+          34.234924
+        ]
+      },
+      "properties": {
+        "stop_id": "424_01",
+        "stop_ids": [
+          "424_01"
+        ],
+        "stop_name": "高野",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "15C"
+        ],
+        "route_names": [
+          "16黒土高野コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.482252,
+          34.222799
+        ]
+      },
+      "properties": {
+        "stop_id": "421_01",
+        "stop_ids": [
+          "421_01"
+        ],
+        "stop_name": "鳥渕",
+        "primary_group": "circ",
+        "groups": [
+          "circ",
+          "resv"
+        ],
+        "route_ids": [
+          "30",
+          "31"
+        ],
+        "route_names": [
+          "30桃山鞆渕コース",
+          "【予約】31桃山鞆渕コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.441465,
+          34.266344
+        ]
+      },
+      "properties": {
+        "stop_id": "121_01",
+        "stop_ids": [
+          "121_01"
+        ],
+        "stop_name": "麻生津中",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "11"
+        ],
+        "route_names": [
+          "11川原西脇コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.4449,
+          34.268509
+        ]
+      },
+      "properties": {
+        "stop_id": "120_01",
+        "stop_ids": [
+          "120_01",
+          "120_02"
+        ],
+        "stop_name": "麻生津大橋南",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "11"
+        ],
+        "route_names": [
+          "11川原西脇コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.377362,
+          34.259324
+        ]
+      },
+      "properties": {
+        "stop_id": "425_01",
+        "stop_ids": [
+          "425_01",
+          "425_02"
+        ],
+        "stop_name": "黒土",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "15C"
+        ],
+        "route_names": [
+          "16黒土高野コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.40475,
+          34.21254
+        ]
+      },
+      "properties": {
+        "stop_id": "408_01",
+        "stop_ids": [
+          "408_01"
+        ],
+        "stop_name": "黒川",
+        "primary_group": "circ",
+        "groups": [
+          "circ",
+          "resv"
+        ],
+        "route_ids": [
+          "30",
+          "31"
+        ],
+        "route_names": [
+          "30桃山鞆渕コース",
+          "【予約】31桃山鞆渕コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.365068,
+          34.259191
+        ]
+      },
+      "properties": {
+        "stop_id": "229_01",
+        "stop_ids": [
+          "229_01"
+        ],
+        "stop_name": "ＪＡ営農センター前",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "13"
+        ],
+        "route_names": [
+          "13長田竜門コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.429365,
+          34.289235
+        ]
+      },
+      "properties": {
+        "stop_id": "204_01",
+        "stop_ids": [
+          "204_01"
+        ],
+        "stop_name": "ＪＡ川原事業所前",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "11"
+        ],
+        "route_names": [
+          "11川原西脇コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.441878,
+          34.298803
+        ]
+      },
+      "properties": {
+        "stop_id": "107_01",
+        "stop_ids": [
+          "107_01",
+          "107_02"
+        ],
+        "stop_name": "ＪＡ直売所前",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "10"
+        ],
+        "route_names": [
+          "10名手上那賀支所コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.407557,
+          34.269821
+        ]
+      },
+      "properties": {
+        "stop_id": "128_01",
+        "stop_ids": [
+          "128_01"
+        ],
+        "stop_name": "ＪＡ粉河支所前",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "11",
+          "12"
+        ],
+        "route_names": [
+          "11川原西脇コース",
+          "12赤尾藤井コース"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.312688,
+          34.220138
+        ]
+      },
+      "properties": {
+        "stop_id": "519_01",
+        "stop_ids": [
+          "519_01"
+        ],
+        "stop_name": "ＪＡ貴志川支所",
+        "primary_group": "circ",
+        "groups": [
+          "circ"
+        ],
+        "route_ids": [
+          "20"
+        ],
+        "route_names": [
+          "20東貴志丸栖コース"
+        ]
+      }
+    }
+  ]
+}

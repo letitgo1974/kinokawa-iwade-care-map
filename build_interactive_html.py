@@ -4,7 +4,7 @@ import math
 import os
 from collections import defaultdict
 
-BASE_DIR = '/home/antigravity/kinokawa_map'
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 DATA_DIR = os.path.join(BASE_DIR, 'data')
 OUT_DIR = os.path.join(BASE_DIR, 'output')
 
@@ -20,6 +20,16 @@ with open(os.path.join(DATA_DIR, 'signboards_wgs84.json'), 'r', encoding='utf-8'
     SB_RECS = json.load(f)
 with open(os.path.join(DATA_DIR, 'isj_kino_iwade_packed.txt'), 'r', encoding='utf-8') as f:
     OFFLINE_ADDR_PACKED = f.read().strip()
+
+GTFS_JSON_PATH = os.path.join(DATA_DIR, 'gtfs_bus_layers.json')
+if os.path.exists(GTFS_JSON_PATH):
+    with open(GTFS_JSON_PATH, 'r', encoding='utf-8') as f:
+        GTFS_DATA = json.load(f)
+else:
+    GTFS_DATA = {'feed_info': {}, 'routes': [], 'stops': []}
+GTFS_FEED = GTFS_DATA.get('feed_info', {})
+GTFS_ROUTES = GTFS_DATA.get('routes', [])
+GTFS_STOPS = GTFS_DATA.get('stops', [])
 
 W = D['w']
 H = D['h']
@@ -484,6 +494,70 @@ for idx, r in enumerate(REC_RECS):
 
 rec_layer_svgs = ''.join(f'<g id="{gid}" style="display:none;">{"".join(rec_groups[gid])}</g>' for gid, *_ in REC_DEFS)
 
+# 紀の川市 GTFS 路線バス・バス停レイヤー（全16路線・277停留所）
+gtfs_route_svgs = []
+gtfs_route_meta_js = []
+gtfs_grp_counts = {'comm': 0, 'circ': 0, 'resv': 0}
+gtfs_route_options = []
+
+for ridx, r in enumerate(GTFS_ROUTES):
+    grp = r.get('group', 'circ')
+    gtfs_grp_counts[grp] = gtfs_grp_counts.get(grp, 0) + 1
+    col = r.get('color', '#2563EB')
+    dash_attr = ' stroke-dasharray="5,3"' if grp == 'resv' else ''
+    path_parts = []
+    for line in r.get('polylines', []):
+        pts = []
+        for lat, lon in line:
+            px, py = project_latlon(lat, lon)
+            pts.append(f'{px:.1f},{py:.1f}')
+        if len(pts) >= 2:
+            path_parts.append('M' + ' L'.join(pts))
+    d_attr = ' '.join(path_parts)
+    if d_attr:
+        gtfs_route_svgs.append(
+            f'<g class="dyn-gtfs-route" data-idx="{ridx}" data-rid="{esc(r["id"])}" data-grp="{grp}" '
+            f'data-pick="1" data-gtfs-route="1" style="cursor:pointer;">'
+            f'<path d="{d_attr}" fill="none" stroke="#ffffff" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" opacity="0.72" pointer-events="none"/>'
+            f'<path d="{d_attr}" fill="none" stroke="{col}" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" opacity="0.90"{dash_attr} pointer-events="none"/>'
+            f'<path d="{d_attr}" fill="none" stroke="transparent" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>'
+            f'</g>'
+        )
+    gtfs_route_meta_js.append({
+        'i': ridx, 'id': r['id'], 'n': r['name'], 'sn': r['short'],
+        'g': grp, 'col': col, 'fare': r.get('fare', ''), 'svc': r.get('service', ''),
+        'tc': r.get('trip_count', 0), 'sc': r.get('stop_count', 0),
+        'via': r.get('via', []),
+    })
+    gtfs_route_options.append(f'<option value="{esc(r["id"])}">{esc(r["short"])}（{r.get("trip_count", 0)}便）</option>')
+
+gtfs_stop_svgs = []
+gtfs_stop_meta_js = []
+for sidx, s in enumerate(GTFS_STOPS):
+    bx, by = project_latlon(s['lat'], s['lon'])
+    bx, by = round(bx, 1), round(by, 1)
+    col = s.get('col', '#2563EB')
+    pg = s.get('pg', 'circ')
+    ring_dash = ' stroke-dasharray="2.4,1.4"' if pg == 'resv' else ''
+    gtfs_stop_svgs.append(
+        f'<g class="dyn-gtfs-stop" data-idx="{sidx}" data-x="{bx}" data-y="{by}" transform="translate({bx},{by})" '
+        f'data-pick="1" data-gtfs-stop="1" style="cursor:pointer;">'
+        f'<circle r="6.8" fill="transparent"/>'
+        f'<circle r="3.9" fill="#ffffff" stroke="{col}" stroke-width="1.9"{ring_dash}/>'
+        f'<circle r="1.4" fill="{col}" pointer-events="none"/>'
+        f'</g>'
+    )
+    gtfs_stop_meta_js.append({
+        'i': sidx, 'id': s['id'], 'ids': s.get('ids', [s['id']]), 'n': s['name'],
+        'lat': s['lat'], 'lon': s['lon'], 'x': bx, 'y': by,
+        'gs': s.get('groups', ['circ']), 'pg': pg, 'col': col,
+        'rids': s.get('rids', []), 'sch': s.get('sch', []),
+    })
+
+gtfs_routes_layer_svg = f'<g id="grp-gtfs-routes" style="display:none;">{"".join(gtfs_route_svgs)}</g>'
+gtfs_stops_layer_svg = f'<g id="grp-gtfs-stops" style="display:none;">{"".join(gtfs_stop_svgs)}</g>'
+gtfs_feed_ver = GTFS_FEED.get('version') or '最新'
+
 STATIC_SVG = (
     f'<g id="grp-admin">{"".join(admin_paths)}</g>'
     f'<g id="grp-towns">{"".join(town_paths)}</g>'
@@ -501,10 +575,12 @@ STATIC_SVG = (
     f'<g id="grp-road-hw">{"".join(road_groups["hw"])}</g>'
     f'<g id="grp-rail">{"".join(rail_svg_parts)}</g>'
     f'<g id="grp-city-border">{city_border_svg}</g>'
+    f'{gtfs_routes_layer_svg}'
     f'<g id="grp-ic">{"".join(ic_nodes_svg)}</g>'
     f'<g id="grp-stations">{"".join(sta_nodes_svg)}</g>'
     f'{pub_layer_svgs}'
     f'{sb_layer_svgs}'
+    f'{gtfs_stops_layer_svg}'
     f'<g id="grp-labels-town">{"".join(lbl_town_svg)}</g>'
     f'<g id="grp-labels-riv">{"".join(lbl_riv_svg)}</g>'
     f'<g id="grp-labels-ic">{"".join(lbl_ic_svg)}</g>'
@@ -547,6 +623,8 @@ OFFLINE_ADDR_JSON = json.dumps(OFFLINE_ADDR_PACKED, ensure_ascii=False)
 EXTRA_SEARCH_JSON = json.dumps(extra_search_items, ensure_ascii=False, separators=(',', ':'))
 REC_JSON = json.dumps(rec_meta_js, ensure_ascii=False, separators=(',', ':'))
 SB_JSON = json.dumps(sb_meta_js, ensure_ascii=False, separators=(',', ':'))
+GTFS_ROUTES_JSON = json.dumps(gtfs_route_meta_js, ensure_ascii=False, separators=(',', ':'))
+GTFS_STOPS_JSON = json.dumps(gtfs_stop_meta_js, ensure_ascii=False, separators=(',', ':'))
 
 html = f'''<!DOCTYPE html>
 <html lang="ja">
@@ -728,6 +806,18 @@ html = f'''<!DOCTYPE html>
   .near-row {{ display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 7px 6px; border-radius: 7px; cursor: pointer; font-size: 13px; }}
   .near-row:hover {{ background: #f1f5f9; }}
   .near-dist {{ font-size: 12px; color: #1e7a50; font-weight: 700; white-space: nowrap; }}
+  .sheet-memo {{ margin-top: 8px; padding-top: 7px; border-top: 1px dashed #e2e8f0; }}
+  .sheet-memo-list {{ display: flex; flex-direction: column; gap: 4px; margin-bottom: 6px; }}
+  .sheet-memo-item {{ display: flex; align-items: flex-start; gap: 6px; font-size: 11.5px; line-height: 1.45; color: #334155; background: #f8fafc; border-radius: 6px; padding: 4px 6px; }}
+  .sheet-memo-time {{ color: #64748b; font-size: 10.5px; white-space: nowrap; flex-shrink: 0; font-variant-numeric: tabular-nums; padding-top: 1px; }}
+  .sheet-memo-text {{ flex: 1; min-width: 0; white-space: pre-wrap; word-break: break-word; overflow-wrap: anywhere; }}
+  .sheet-memo-del {{ appearance: none; border: none; background: transparent; color: #94a3b8; font-size: 13px; line-height: 1; padding: 0 3px; cursor: pointer; flex-shrink: 0; }}
+  .sheet-memo-del:hover {{ color: #dc2626; }}
+  .sheet-memo-form {{ display: flex; align-items: center; gap: 5px; }}
+  .sheet-memo-input {{ flex: 1; min-width: 0; border: 1px solid #cbd5e1; border-radius: 6px; padding: 4px 8px; font-size: 12px; color: #1f2937; background: #f8fafc; outline: none; }}
+  .sheet-memo-input:focus {{ border-color: #1e7a50; background: #fff; }}
+  .sheet-memo-btn {{ appearance: none; border: 1px solid #1e7a50; background: #1e7a50; color: #fff; border-radius: 6px; padding: 4px 10px; font-size: 11.5px; font-weight: 700; cursor: pointer; white-space: nowrap; flex-shrink: 0; }}
+  .sheet-memo-btn:active {{ opacity: 0.85; }}
   @keyframes pinPulse {{ 0% {{ r: 6; opacity: 0.7; }} 100% {{ r: 22; opacity: 0; }} }}
   .pin-pulse {{ animation: pinPulse 1.6s ease-out infinite; }}
   #tooltip {{ position: absolute; pointer-events: none; background: rgba(24,30,39,0.92); color: #fff; padding: 6px 10px; border-radius: 7px; font-size: 12px; line-height: 1.4; display: none; z-index: 26; max-width: 270px; }}
@@ -749,7 +839,7 @@ html = f'''<!DOCTYPE html>
     }}
     aside#drawer.open {{ display: flex; transform: translateX(0); }}
     .drawer-head {{ display: flex; }}
-    #addrInput, .search-input, select.sel {{ font-size: 16px; }}
+    #addrInput, .search-input, select.sel, .sheet-memo-input {{ font-size: 16px; }}
     #addrForm {{ padding: 3px 4px 3px 9px; }}
     #addrBtn {{ padding: 7px 11px; }}
     #infoSheet {{
@@ -843,6 +933,7 @@ html = f'''<!DOCTYPE html>
           <button class="btn btn-sm" id="btnActOnly" type="button">活動拠点</button>
           <button class="btn btn-sm" id="btnRecOnly" type="button">求人のみ</button>
           <button class="btn btn-sm" id="btnSbOnly" type="button">バスのみ</button>
+          <button class="btn btn-sm" id="btnGtfsOnly" type="button">路線バス</button>
         </div>
         <div style="font-size:10.5px;color:#59636e;font-weight:700;margin:3px 0 1px;">介護サービス（19属性）</div>
         {"".join(fac_checkbox_care)}
@@ -857,6 +948,19 @@ html = f'''<!DOCTYPE html>
         <h2><span>求人・ボランティア（{len(REC_RECS)}件）</span></h2>
         <label class="layer"><input type="checkbox" class="rec-cb" data-kind="パート・雇用" data-layer="grp-rec-part" /><span style="display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;border-radius:50%;background:#facc15;border:1.5px solid #78350f;color:#451a03;font-size:9px;font-weight:800;flex-shrink:0;">求</span><span>パート・雇用</span><span class="layer-count">{rec_counts.get("パート・雇用",0)}</span></label>
         <label class="layer"><input type="checkbox" class="rec-cb" data-kind="ボランティア" data-layer="grp-rec-vol" /><span style="display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;border-radius:50%;background:#0284c7;border:1.5px solid #fff;box-shadow:0 0 0 1px #0284c7;color:#fff;font-size:9px;font-weight:800;flex-shrink:0;">ボ</span><span>ボランティア</span><span class="layer-count">{rec_counts.get("ボランティア",0)}</span></label>
+
+        <h2><span>路線バス・GTFS（{len(GTFS_ROUTES)}路線・{len(GTFS_STOPS)}停）</span><span id="gtfsShownBadge" class="layer-count">0路線</span></h2>
+        <label class="layer"><input type="checkbox" class="gtfs-cb" data-grp="comm" /><span class="swatch" style="background:#1A72B2;height:3.5px;"></span><span>紀の川コミュニティバス</span><span class="layer-count">{gtfs_grp_counts.get("comm",0)}</span></label>
+        <label class="layer"><input type="checkbox" class="gtfs-cb" data-grp="circ" /><span class="swatch" style="background:#2563EB;height:3.5px;"></span><span>地域巡回バス（定時）</span><span class="layer-count">{gtfs_grp_counts.get("circ",0)}</span></label>
+        <label class="layer"><input type="checkbox" class="gtfs-cb" data-grp="resv" /><span class="swatch" style="border-top:2.5px dashed #dc2626;height:0;"></span><span>地域巡回バス（予約制）</span><span class="layer-count">{gtfs_grp_counts.get("resv",0)}</span></label>
+        <label class="layer" style="font-size:11px;color:#59636e;"><input type="checkbox" id="cbGtfsStops" checked /><span class="swatch-dot" style="border-color:#2563EB;"></span><span>バス停マーカーを表示</span><span id="gtfsStopBadge" class="layer-count">0停</span></label>
+        <div class="filter-row">
+          <select id="gtfsRouteFilter" class="sel" aria-label="路線バス コースで絞り込み">
+            <option value="">コース：すべて（{len(GTFS_ROUTES)}路線）</option>
+            {"".join(gtfs_route_options)}
+          </select>
+        </div>
+        <div style="font-size:10px;color:#64748b;margin-top:2px;">※ 紀の川市公式GTFS（{esc(gtfs_feed_ver)}・CC BY 4.0）</div>
 
         <h2><span>オンデマンドバス（{len(SB_RECS)}件）</span><span id="sbShownBadge" class="layer-count">0件</span></h2>
         <label class="layer"><input type="checkbox" class="sb-cb" data-grp="パネル" data-layer="grp-sb-panel" /><span style="display:inline-block;width:10px;height:10px;margin:0 3px;background:#ca8a04;border-radius:2px;flex-shrink:0;"></span><span>パネル（既設含む）</span><span class="layer-count">{sb_counts.get("パネル",0)}</span></label>
@@ -922,10 +1026,10 @@ html = f'''<!DOCTYPE html>
     <div class="backdrop" id="backdrop"></div>
 
     <div class="map-wrap" id="wrap">
-      <svg id="map" xmlns="http://www.w3.org/2000/svg" viewBox="{INIT_VB}" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" role="img" aria-label="紀の川市・岩出市 介護・医療・活動拠点・求人・オンデマンドバスマップ">{STATIC_SVG}</svg>
+      <svg id="map" xmlns="http://www.w3.org/2000/svg" viewBox="{INIT_VB}" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" role="img" aria-label="紀の川市・岩出市 介護・医療・活動拠点・求人・路線バス・オンデマンドバスマップ">{STATIC_SVG}</svg>
       <div id="addrBar" role="search">
         <form id="addrForm" autocomplete="off">
-          <input id="addrInput" type="search" enterkeyhint="search" placeholder="住所・駅・バスNO検索" aria-label="住所・駅・施設・オンデマンドバス検索" />
+          <input id="addrInput" type="search" enterkeyhint="search" placeholder="住所・駅・バス停・バスNO検索" aria-label="住所・駅・施設・バス停・オンデマンドバス検索" />
           <button id="addrClear" type="button" aria-label="検索とピンを消す">×</button>
           <button id="addrBtn" type="submit">検索</button>
         </form>
@@ -944,7 +1048,7 @@ html = f'''<!DOCTYPE html>
   </main>
 
   <footer>
-    出典：介護施設・活動拠点・パンフ(R8.7)・居宅一覧(R8.1)・求人CSV(16件)・オンデマンドバス(608件・旧測地系変換済)｜ 基図：地理院ベクトルタイル・国交省(N03/N06/N10/N01/N02/P34/P30/P29/P02/P13)
+    出典：介護施設・活動拠点・パンフ(R8.7)・居宅一覧(R8.1)・求人CSV(16件)・紀の川市GTFS({esc(gtfs_feed_ver)}・CC BY 4.0)・オンデマンドバス(608件)｜ 基図：地理院ベクトルタイル・国交省
   </footer>
 </div>
 
@@ -963,6 +1067,8 @@ html = f'''<!DOCTYPE html>
     var EXTRA_SEARCH = {EXTRA_SEARCH_JSON};
     var RECS = {REC_JSON};
     var SBS = {SB_JSON};
+    var GTFS_ROUTES = {GTFS_ROUTES_JSON};
+    var GTFS_STOPS = {GTFS_STOPS_JSON};
     var NS = "http://www.w3.org/2000/svg";
     var svg = document.getElementById("map");
     var wrap = document.getElementById("wrap");
@@ -1016,6 +1122,19 @@ html = f'''<!DOCTYPE html>
       sbNodes.push({{ g: elS, x: rec.x, y: rec.y, idx: idx }});
       sbNodeMap[idx] = elS;
     }});
+    var gtfsRouteNodes = [], gtfsRouteNodeMap = {{}};
+    svg.querySelectorAll(".dyn-gtfs-route").forEach(function(elGr) {{
+      var idx = Number(elGr.getAttribute("data-idx"));
+      gtfsRouteNodes.push({{ g: elGr, idx: idx }});
+      gtfsRouteNodeMap[idx] = elGr;
+    }});
+    var gtfsStopNodes = [], gtfsStopNodeMap = {{}};
+    svg.querySelectorAll(".dyn-gtfs-stop").forEach(function(elGs) {{
+      var idx = Number(elGs.getAttribute("data-idx"));
+      var rec = GTFS_STOPS[idx];
+      gtfsStopNodes.push({{ g: elGs, x: rec.x, y: rec.y, idx: idx }});
+      gtfsStopNodeMap[idx] = elGs;
+    }});
 
     function facInfoObj(f) {{
       var lines = [];
@@ -1036,6 +1155,7 @@ html = f'''<!DOCTYPE html>
       else if (f.st === "活動中") {{ wb = "活動中"; wc = " active"; }}
       else if (f.st === "廃止") {{ wb = "廃止"; wc = " closed"; }}
       return {{
+        memoKey: "fac|" + f.c + "|" + f.n + "|" + f.lat.toFixed(5) + "," + f.lon.toFixed(5),
         title: f.n, badge: f.c, badgeColor: f.col,
         warnBadge: wb, warnClass: wc,
         short: (f.t ? f.t + " / " : "") + (f.st === "廃止" ? "廃止" : (f.sub && f.sub !== "活動中" ? f.sub : f.c)),
@@ -1064,6 +1184,7 @@ html = f'''<!DOCTYPE html>
       if (r.url) links += '<a href="' + esc(r.url) + '" target="_blank" rel="noopener">求人ページを開く</a>';
       links += '<a href="https://www.google.com/maps?q=' + r.lat + ',' + r.lon + '" target="_blank" rel="noopener">Googleマップ</a>';
       return {{
+        memoKey: "rec|" + r.id,
         title: r.n, badge: (r.k === "ボランティア" ? "ボランティア募集" : "求人・パート等"),
         badgeColor: r.col, warnBadge: r.dl ? ("締切: " + r.dl) : "", warnClass: "",
         short: r.k + " / " + (r.t || "") + (r.jt ? " / " + r.jt.replace(/\\n/g, " ") : ""),
@@ -1080,6 +1201,7 @@ html = f'''<!DOCTYPE html>
       lines.push("元座標(旧日本測地系): " + s.ry.toFixed(5) + ", " + s.rx.toFixed(5));
       var links = '<a href="https://www.google.com/maps?q=' + s.lat + ',' + s.lon + '" target="_blank" rel="noopener">Googleマップ</a>';
       return {{
+        memoKey: "sb|" + s.no,
         title: "バスNo." + s.no + " " + s.n,
         badge: "オンデマンドバス：" + s.k, badgeColor: s.col,
         short: s.ar + " / " + s.k + (s.m ? " / " + s.m : ""),
@@ -1087,19 +1209,121 @@ html = f'''<!DOCTYPE html>
       }};
     }}
 
+    function gtfsGroupLabel(g) {{
+      if (g === "comm") return "紀の川コミュニティバス";
+      if (g === "resv") return "地域巡回バス（予約制）";
+      return "地域巡回バス";
+    }}
+    function gtfsRouteInfoObj(r) {{
+      var lines = [];
+      if (r.svc) lines.push("運行日: " + esc(r.svc));
+      if (r.fare) lines.push("運賃: " + esc(r.fare));
+      lines.push("便数: 1日 " + r.tc + " 便 ／ 停留所: " + r.sc + " か所");
+      if (r.via && r.via.length > 0) {{
+        var viaTxt = r.via.length <= 16 ? r.via.join(" → ") : (r.via.slice(0, 14).join(" → ") + " … 他" + (r.via.length - 14) + "停");
+        lines.push('<span style="font-size:12px;color:#475569;">主な経由: ' + esc(viaTxt) + '</span>');
+      }}
+      return {{
+        memoKey: "gtfs-route|" + r.id,
+        title: r.n,
+        badge: gtfsGroupLabel(r.g), badgeColor: r.col,
+        warnBadge: r.g === "resv" ? "要予約" : "", warnClass: "",
+        short: (r.fare ? r.fare + " / " : "") + "1日" + r.tc + "便",
+        meta: lines.join("<br/>"), links: ""
+      }};
+    }}
+    function gtfsStopInfoObj(s) {{
+      var lines = [];
+      lines.push("停留所ID: " + esc((s.ids || [s.id]).join(", ")));
+      if (s.sch && s.sch.length > 0) {{
+        for (var i = 0; i < s.sch.length; i++) {{
+          var sc = s.sch[i];
+          var tmTxt = sc.times && sc.times.length > 0 ? sc.times.join(", ") : "-";
+          lines.push(
+            '<div style="margin-top:4px;padding:4px 6px;background:#f8fafc;border-left:3px solid ' + esc(sc.col) + ';border-radius:4px;font-size:12px;line-height:1.45;">' +
+            '<div style="font-weight:700;color:#1e293b;">' + esc(sc.rn) + '（' + (sc.times ? sc.times.length : 0) + '便）</div>' +
+            '<div style="color:#475569;font-size:11.5px;font-variant-numeric:tabular-nums;">' + esc(tmTxt) + '</div></div>'
+          );
+        }}
+      }}
+      lines.push('<div style="margin-top:4px;font-size:12px;color:#64748b;">座標: ' + s.lat.toFixed(5) + ", " + s.lon.toFixed(5) + '</div>');
+      var links = '<a href="https://www.google.com/maps?q=' + s.lat + ',' + s.lon + '" target="_blank" rel="noopener">Googleマップ</a>';
+      var rNames = (s.sch || []).map(function(x) {{ return x.rn; }}).join(" / ");
+      return {{
+        memoKey: "gtfs-stop|" + s.id,
+        title: s.n + "（バス停）",
+        badge: gtfsGroupLabel(s.pg), badgeColor: s.col,
+        warnBadge: (s.gs && s.gs.length === 1 && s.gs[0] === "resv") ? "要予約" : "", warnClass: "",
+        short: rNames || gtfsGroupLabel(s.pg),
+        meta: lines.join(""), links: links
+      }};
+    }}
+
     function readInfo(node) {{
       if (node._featureInfo) return node._featureInfo;
       if (node.getAttribute && node.getAttribute("data-rec") === "1") return recInfoObj(RECS[Number(node.getAttribute("data-idx"))]);
       if (node.getAttribute && node.getAttribute("data-sb") === "1") return sbInfoObj(SBS[Number(node.getAttribute("data-idx"))]);
+      if (node.getAttribute && node.getAttribute("data-gtfs-stop") === "1") return gtfsStopInfoObj(GTFS_STOPS[Number(node.getAttribute("data-idx"))]);
+      if (node.getAttribute && node.getAttribute("data-gtfs-route") === "1") return gtfsRouteInfoObj(GTFS_ROUTES[Number(node.getAttribute("data-idx"))]);
       if (node.getAttribute && node.getAttribute("data-fac") === "1") return facInfoObj(FACS[Number(node.getAttribute("data-idx"))]);
       if (node.getAttribute && node.getAttribute("data-title")) {{
         var badge = node.getAttribute("data-badge") || "";
+        var title = node.getAttribute("data-title");
         var sh = node.getAttribute("data-short") || badge;
         var lat = node.getAttribute("data-lat"), lon = node.getAttribute("data-lon");
         var lk = (lat && lon) ? '<a href="https://www.google.com/maps?q=' + esc(lat) + ',' + esc(lon) + '" target="_blank" rel="noopener">Googleマップ</a>' : "";
-        return {{ title: node.getAttribute("data-title"), badge: badge, badgeColor: node.getAttribute("data-color") || "#475569", short: sh, meta: esc(sh).replace(/／/g, "<br/>"), links: lk }};
+        return {{
+          memoKey: "pt|" + badge + "|" + title + (lat && lon ? "|" + lat + "," + lon : ""),
+          title: title, badge: badge, badgeColor: node.getAttribute("data-color") || "#475569",
+          short: sh, meta: esc(sh).replace(/／/g, "<br/>"), links: lk
+        }};
       }}
       return null;
+    }}
+
+    // ポイントごとのローカルメモ（localStorage保存）
+    var MEMO_STORAGE_KEY = "kinokawa_iwade_point_memos_v1";
+    var memoCache = null;
+    function loadMemoStore() {{
+      if (memoCache) return memoCache;
+      try {{
+        var raw = window.localStorage ? window.localStorage.getItem(MEMO_STORAGE_KEY) : null;
+        var parsed = raw ? JSON.parse(raw) : {{}};
+        memoCache = (parsed && typeof parsed === "object" && !Array.isArray(parsed)) ? parsed : {{}};
+      }} catch (_) {{
+        memoCache = {{}};
+      }}
+      return memoCache;
+    }}
+    function saveMemoStore() {{
+      try {{
+        if (window.localStorage) window.localStorage.setItem(MEMO_STORAGE_KEY, JSON.stringify(memoCache || {{}}));
+      }} catch (_) {{}}
+    }}
+    function fmtMemoTime(d) {{
+      function p2(n) {{ return (n < 10 ? "0" : "") + n; }}
+      return d.getFullYear() + "/" + p2(d.getMonth() + 1) + "/" + p2(d.getDate()) + " " + p2(d.getHours()) + ":" + p2(d.getMinutes());
+    }}
+    function getPointMemos(key) {{
+      if (!key) return [];
+      var st = loadMemoStore();
+      return Array.isArray(st[key]) ? st[key] : [];
+    }}
+    function addPointMemo(key, text) {{
+      var t = String(text || "").trim();
+      if (!key || !t) return false;
+      var st = loadMemoStore();
+      if (!Array.isArray(st[key])) st[key] = [];
+      st[key].unshift({{ t: fmtMemoTime(new Date()), text: t }});
+      saveMemoStore();
+      return true;
+    }}
+    function delPointMemo(key, idx) {{
+      var st = loadMemoStore();
+      if (!Array.isArray(st[key])) return;
+      st[key].splice(idx, 1);
+      if (st[key].length === 0) delete st[key];
+      saveMemoStore();
     }}
 
     function getRealBox() {{
@@ -1152,10 +1376,11 @@ html = f'''<!DOCTYPE html>
     function showSheet(info) {{
       syncViewportMetrics();
       infoSheet.classList.remove("expanded");
+      var memoKey = info.memoKey || ("pt|" + (info.badge || "") + "|" + (info.title || ""));
       var b = info.badge ? '<span class="sheet-badge" style="background:' + esc(info.badgeColor) + '">' + esc(info.badge) + '</span>' : "";
       var w = info.warnBadge ? '<span class="warn-badge' + esc(info.warnClass || "") + '">' + esc(info.warnBadge) + '</span>' : "";
       var bd = (b || w) ? '<div class="sheet-badges">' + b + w + '</div>' : "";
-      var body = (info.meta ? '<div class="sheet-meta">' + info.meta + '</div>' : '') + (info.extraHtml || '');
+      var body = (info.meta ? '<div class="sheet-meta">' + info.meta + '</div>' : '') + (info.extraHtml || '') + '<div class="sheet-memo"></div>';
       var lk = info.links ? '<div class="sheet-links">' + info.links + '</div>' : "";
       infoSheet.innerHTML =
         '<div class="sheet-grip" role="button" aria-label="詳細の高さを切り替え"><span></span></div>' +
@@ -1168,6 +1393,50 @@ html = f'''<!DOCTYPE html>
       infoSheet.querySelector(".close-btn").onclick = closeSheet;
       var expBtn = infoSheet.querySelector(".expand-btn");
       var grip = infoSheet.querySelector(".sheet-grip");
+      var sb = infoSheet.querySelector(".sheet-body");
+      function refreshSheetLayout() {{
+        if (expBtn && sb) expBtn.style.display = (sb.scrollHeight > sb.clientHeight + 4 || infoSheet.classList.contains("expanded")) ? "" : "none";
+        updateSheetOffset();
+      }}
+      function renderMemoBox() {{
+        var box = infoSheet.querySelector(".sheet-memo");
+        if (!box) return;
+        var list = getPointMemos(memoKey);
+        var listHtml = "";
+        if (list.length > 0) {{
+          listHtml = '<div class="sheet-memo-list">';
+          for (var mi = 0; mi < list.length; mi++) {{
+            listHtml += '<div class="sheet-memo-item">' +
+              '<span class="sheet-memo-time">' + esc(list[mi].t) + '</span>' +
+              '<span class="sheet-memo-text">' + esc(list[mi].text) + '</span>' +
+              '<button class="sheet-memo-del" type="button" data-del-memo="' + mi + '" aria-label="メモを削除">×</button>' +
+              '</div>';
+          }}
+          listHtml += '</div>';
+        }}
+        box.innerHTML = listHtml +
+          '<form class="sheet-memo-form">' +
+          '<input class="sheet-memo-input" type="text" placeholder="メモを書く..." autocomplete="off" />' +
+          '<button class="sheet-memo-btn" type="submit">保存</button>' +
+          '</form>';
+        box.querySelectorAll("[data-del-memo]").forEach(function(btn) {{
+          btn.onclick = function() {{
+            delPointMemo(memoKey, Number(btn.getAttribute("data-del-memo")));
+            renderMemoBox();
+            requestAnimationFrame(refreshSheetLayout);
+          }};
+        }});
+        var form = box.querySelector(".sheet-memo-form");
+        var inp = box.querySelector(".sheet-memo-input");
+        form.onsubmit = function(ev) {{
+          ev.preventDefault();
+          if (addPointMemo(memoKey, inp.value)) {{
+            renderMemoBox();
+            requestAnimationFrame(refreshSheetLayout);
+          }}
+        }};
+      }}
+      renderMemoBox();
       function toggleExpand() {{
         var isExp = infoSheet.classList.toggle("expanded");
         if (expBtn) expBtn.textContent = isExp ? "戻す" : "拡大";
@@ -1180,17 +1449,9 @@ html = f'''<!DOCTYPE html>
       if (info.onMount) info.onMount(infoSheet);
       infoSheet.classList.add("show");
       document.body.classList.add("sheet-open");
-      var sb = infoSheet.querySelector(".sheet-body");
       if (sb) sb.scrollTop = 0;
-      if (expBtn) {{
-        var hasOverflow = sb && (sb.scrollHeight > sb.clientHeight + 4);
-        expBtn.style.display = hasOverflow ? "" : "none";
-      }}
-      updateSheetOffset();
-      requestAnimationFrame(function() {{
-        if (expBtn && sb) expBtn.style.display = (sb.scrollHeight > sb.clientHeight + 4 || infoSheet.classList.contains("expanded")) ? "" : "none";
-        updateSheetOffset();
-      }});
+      refreshSheetLayout();
+      requestAnimationFrame(refreshSheetLayout);
       setTimeout(updateSheetOffset, 90);
     }}
 
@@ -1247,12 +1508,14 @@ html = f'''<!DOCTYPE html>
       var fs = Math.max(0.30, Math.min(1.22, 1.06 / Math.pow(pxPerSvg, 0.60))).toFixed(3);
       var rs = Math.max(0.36, Math.min(1.26, 1.08 / Math.pow(pxPerSvg, 0.58))).toFixed(3);
       var ss = Math.max(0.26, Math.min(1.18, 0.96 / Math.pow(pxPerSvg, 0.55))).toFixed(3);
+      var gs = Math.max(0.30, Math.min(1.20, 1.00 / Math.pow(pxPerSvg, 0.56))).toFixed(3);
       var sp = Math.max(0.35, Math.min(1.35, 1.05 / Math.pow(pxPerSvg, 0.62))).toFixed(3);
       for (var i = 0; i < dynLabels.length; i++) dynLabels[i].g.setAttribute("transform", "translate(" + dynLabels[i].x + "," + dynLabels[i].y + ") scale(" + ls + ")");
       for (var j = 0; j < dynPins.length; j++) dynPins[j].g.setAttribute("transform", "translate(" + dynPins[j].x + "," + dynPins[j].y + ") scale(" + ps + ")");
       for (var k = 0; k < facNodes.length; k++) facNodes[k].g.setAttribute("transform", "translate(" + facNodes[k].x + "," + facNodes[k].y + ") scale(" + fs + ")");
       for (var ri = 0; ri < recNodes.length; ri++) recNodes[ri].g.setAttribute("transform", "translate(" + recNodes[ri].x + "," + recNodes[ri].y + ") scale(" + rs + ")");
       for (var si = 0; si < sbNodes.length; si++) sbNodes[si].g.setAttribute("transform", "translate(" + sbNodes[si].x + "," + sbNodes[si].y + ") scale(" + ss + ")");
+      for (var gi = 0; gi < gtfsStopNodes.length; gi++) gtfsStopNodes[gi].g.setAttribute("transform", "translate(" + gtfsStopNodes[gi].x + "," + gtfsStopNodes[gi].y + ") scale(" + gs + ")");
       if (searchPinState && searchPinState.g) searchPinState.g.setAttribute("transform", "translate(" + searchPinState.x + "," + searchPinState.y + ") scale(" + sp + ")");
     }}
     function updateScaleBar() {{
@@ -1359,8 +1622,17 @@ html = f'''<!DOCTYPE html>
       document.querySelectorAll(".fac-cb").forEach(function(cb) {{ if (cb.checked) act[cb.getAttribute("data-cat")] = true; }});
       return act;
     }}
+    function ensureFacLayerOn(rec) {{
+      if (!rec || !rec.g) return;
+      var cb = document.querySelector('.fac-cb[data-layer="' + rec.g + '"]');
+      if (cb && !cb.checked) {{
+        cb.checked = true;
+        applyFilters();
+      }}
+    }}
     function applyFilters() {{
       var act = getActiveCats();
+      var hasActiveCat = Object.keys(act).length > 0;
       var town = document.getElementById("townFilter").value;
       var q = (document.getElementById("facSearch").value || "").trim().toLowerCase();
       document.querySelectorAll(".fac-cb").forEach(function(cb) {{
@@ -1369,29 +1641,59 @@ html = f'''<!DOCTYPE html>
       }});
       var listEl = document.getElementById("facList");
       listEl.innerHTML = "";
-      var shown = 0, rendered = 0;
+      var activeMatches = [], allMatches = [];
       for (var i = 0; i < FACS.length; i++) {{
         var f = FACS[i];
-        var vis = !!act[f.c] && (!town || f.t === town) && (!q || (f.n + " " + f.c + " " + f.sub + " " + f.a + " " + f.t + " " + f.m).toLowerCase().indexOf(q) >= 0);
-        if (facNodeMap[i]) facNodeMap[i].style.display = vis ? "" : "none";
-        if (vis) {{
-          shown++;
-          if (rendered < 120) {{
-            rendered++;
-            var row = document.createElement("div");
-            row.className = "fac-item";
-            var stTag = (f.st === "要確認") ? " ・ 要確認" : (f.st === "廃止" ? " ・ 廃止" : "");
-            row.innerHTML = '<span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:' + f.col + ';flex-shrink:0;"></span>' +
-              '<div style="min-width:0;flex:1;"><div style="font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">' + esc(f.n) + '</div>' +
-              '<div class="sub-txt">' + esc(f.c) + ' ・ ' + esc(f.t) + stTag + '</div></div>';
-            (function(rec) {{
-              row.onclick = function() {{ flyTo(rec.x, rec.y, 130); showSheet(facInfoObj(rec)); if (window.innerWidth < 900 || document.body.classList.contains("landscape-short")) closeDrawer(); }};
-            }})(f);
-            listEl.appendChild(row);
-          }}
+        var matchTQ = (!town || f.t === town) && (!q || (f.n + " " + f.c + " " + f.sub + " " + f.a + " " + f.t + " " + f.m).toLowerCase().indexOf(q) >= 0);
+        var mapVis = !!act[f.c] && matchTQ;
+        if (facNodeMap[i]) facNodeMap[i].style.display = mapVis ? "" : "none";
+        if (matchTQ) {{
+          allMatches.push(f);
+          if (act[f.c]) activeMatches.push(f);
         }}
       }}
-      if (shown > rendered) {{
+      var useFallback = false;
+      var listSrc;
+      if (!hasActiveCat) {{
+        listSrc = allMatches;
+      }} else if (activeMatches.length === 0 && q && allMatches.length > 0) {{
+        listSrc = allMatches;
+        useFallback = true;
+      }} else {{
+        listSrc = activeMatches;
+      }}
+      if (useFallback) {{
+        var hint = document.createElement("div");
+        hint.style.cssText = "font-size:10px;color:#b45309;background:#fffbeb;border-radius:5px;padding:4px 6px;margin-bottom:3px;";
+        hint.textContent = "※ OFF中の属性から一致（タップで表示ON）";
+        listEl.appendChild(hint);
+      }}
+      var shown = listSrc.length, rendered = 0;
+      for (var li = 0; li < listSrc.length && rendered < 120; li++) {{
+        var item = listSrc[li];
+        rendered++;
+        var row = document.createElement("div");
+        row.className = "fac-item";
+        var stTag = (item.st === "要確認") ? " ・ 要確認" : (item.st === "廃止" ? " ・ 廃止" : "");
+        row.innerHTML = '<span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:' + item.col + ';flex-shrink:0;"></span>' +
+          '<div style="min-width:0;flex:1;"><div style="font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">' + esc(item.n) + '</div>' +
+          '<div class="sub-txt">' + esc(item.c) + ' ・ ' + esc(item.t) + stTag + '</div></div>';
+        (function(rec) {{
+          row.onclick = function() {{
+            ensureFacLayerOn(rec);
+            flyTo(rec.x, rec.y, 130);
+            showSheet(facInfoObj(rec));
+            if (window.innerWidth < 900 || document.body.classList.contains("landscape-short")) closeDrawer();
+          }};
+        }})(item);
+        listEl.appendChild(row);
+      }}
+      if (shown === 0) {{
+        var empty = document.createElement("div");
+        empty.style.cssText = "font-size:11px;color:#64748b;text-align:center;padding:12px 6px;";
+        empty.textContent = "該当する施設・拠点がありません";
+        listEl.appendChild(empty);
+      }} else if (shown > rendered) {{
         var more = document.createElement("div");
         more.style.cssText = "font-size:10.5px;color:#59636e;text-align:center;padding:5px;";
         more.textContent = "他 " + (shown - rendered) + " 件（検索・地区で絞り込めます）";
@@ -1428,40 +1730,112 @@ html = f'''<!DOCTYPE html>
     document.querySelectorAll(".rec-cb").forEach(function(cb) {{ cb.addEventListener("change", applyExtraFilters); }});
     document.querySelectorAll(".sb-cb").forEach(function(cb) {{ cb.addEventListener("change", applyExtraFilters); }});
     document.getElementById("sbAreaFilter").addEventListener("change", applyExtraFilters);
+
+    function applyGtfsFilters() {{
+      var gAct = {{}};
+      document.querySelectorAll(".gtfs-cb").forEach(function(cb) {{
+        if (cb.checked) gAct[cb.getAttribute("data-grp")] = true;
+      }});
+      var routeSel = document.getElementById("gtfsRouteFilter");
+      var selRid = routeSel ? routeSel.value : "";
+      var showStopsCb = document.getElementById("cbGtfsStops");
+      var showStops = !showStopsCb || showStopsCb.checked;
+
+      var visRouteIds = {{}};
+      var shownRoutes = 0;
+      for (var ri = 0; ri < GTFS_ROUTES.length; ri++) {{
+        var r = GTFS_ROUTES[ri];
+        var rvis = !!gAct[r.g] && (!selRid || r.id === selRid);
+        if (gtfsRouteNodeMap[ri]) gtfsRouteNodeMap[ri].style.display = rvis ? "" : "none";
+        if (rvis) {{ shownRoutes++; visRouteIds[r.id] = true; }}
+      }}
+      var grpR = document.getElementById("grp-gtfs-routes");
+      if (grpR) grpR.style.display = shownRoutes > 0 ? "" : "none";
+
+      var shownStops = 0;
+      for (var si = 0; si < GTFS_STOPS.length; si++) {{
+        var s = GTFS_STOPS[si];
+        var hit = false;
+        if (showStops && shownRoutes > 0 && s.rids) {{
+          for (var j = 0; j < s.rids.length; j++) {{
+            if (visRouteIds[s.rids[j]]) {{ hit = true; break; }}
+          }}
+        }}
+        if (gtfsStopNodeMap[si]) gtfsStopNodeMap[si].style.display = hit ? "" : "none";
+        if (hit) shownStops++;
+      }}
+      var grpS = document.getElementById("grp-gtfs-stops");
+      if (grpS) grpS.style.display = shownStops > 0 ? "" : "none";
+
+      var rb = document.getElementById("gtfsShownBadge");
+      if (rb) rb.textContent = shownRoutes + "路線";
+      var sb = document.getElementById("gtfsStopBadge");
+      if (sb) sb.textContent = shownStops + "停";
+    }}
+    document.querySelectorAll(".gtfs-cb").forEach(function(cb) {{ cb.addEventListener("change", applyGtfsFilters); }});
+    var cbGtfsStopsEl = document.getElementById("cbGtfsStops");
+    if (cbGtfsStopsEl) cbGtfsStopsEl.addEventListener("change", applyGtfsFilters);
+    var gtfsRouteFilterEl = document.getElementById("gtfsRouteFilter");
+    if (gtfsRouteFilterEl) gtfsRouteFilterEl.addEventListener("change", function() {{
+      var rid = this.value;
+      if (rid) {{
+        for (var i = 0; i < GTFS_ROUTES.length; i++) {{
+          if (GTFS_ROUTES[i].id === rid) {{
+            var grp = GTFS_ROUTES[i].g;
+            document.querySelectorAll(".gtfs-cb").forEach(function(cb) {{
+              if (cb.getAttribute("data-grp") === grp) cb.checked = true;
+            }});
+            break;
+          }}
+        }}
+      }}
+      applyGtfsFilters();
+    }});
+
     document.getElementById("btnAllOn").onclick = function() {{
-      document.querySelectorAll(".fac-cb,.rec-cb,.sb-cb,.pub-cb").forEach(function(cb) {{ cb.checked = true; var g = document.getElementById(cb.getAttribute("data-layer")); if (g) g.style.display = ""; }});
+      document.querySelectorAll(".fac-cb,.rec-cb,.sb-cb,.pub-cb,.gtfs-cb").forEach(function(cb) {{ cb.checked = true; var g = document.getElementById(cb.getAttribute("data-layer")); if (g) g.style.display = ""; }});
+      if (cbGtfsStopsEl) cbGtfsStopsEl.checked = true;
+      if (gtfsRouteFilterEl) gtfsRouteFilterEl.value = "";
       var cl = document.getElementById("cbCluster"); if (cl) {{ cl.checked = true; var gl = document.getElementById("grp-cluster-lines"); if (gl) gl.style.display = ""; }}
-      applyFilters(); applyExtraFilters();
+      applyFilters(); applyExtraFilters(); applyGtfsFilters();
     }};
     document.getElementById("btnAllOff").onclick = function() {{
-      document.querySelectorAll(".fac-cb,.rec-cb,.sb-cb,.pub-cb").forEach(function(cb) {{ cb.checked = false; var g = document.getElementById(cb.getAttribute("data-layer")); if (g) g.style.display = "none"; }});
+      document.querySelectorAll(".fac-cb,.rec-cb,.sb-cb,.pub-cb,.gtfs-cb").forEach(function(cb) {{ cb.checked = false; var g = document.getElementById(cb.getAttribute("data-layer")); if (g) g.style.display = "none"; }});
+      if (gtfsRouteFilterEl) gtfsRouteFilterEl.value = "";
       var cl = document.getElementById("cbCluster"); if (cl) {{ cl.checked = false; var gl = document.getElementById("grp-cluster-lines"); if (gl) gl.style.display = "none"; }}
-      applyFilters(); applyExtraFilters();
+      applyFilters(); applyExtraFilters(); applyGtfsFilters();
     }};
     document.getElementById("btnCareOnly").onclick = function() {{
       document.querySelectorAll(".fac-cb").forEach(function(cb) {{ cb.checked = (cb.getAttribute("data-kind") === "care"); }});
-      document.querySelectorAll(".rec-cb,.sb-cb").forEach(function(cb) {{ cb.checked = false; }});
-      applyFilters(); applyExtraFilters();
+      document.querySelectorAll(".rec-cb,.sb-cb,.gtfs-cb").forEach(function(cb) {{ cb.checked = false; }});
+      applyFilters(); applyExtraFilters(); applyGtfsFilters();
     }};
     document.getElementById("btnMedOnly").onclick = function() {{
       document.querySelectorAll(".fac-cb").forEach(function(cb) {{ cb.checked = (cb.getAttribute("data-kind") === "med"); }});
-      document.querySelectorAll(".rec-cb,.sb-cb").forEach(function(cb) {{ cb.checked = false; }});
-      applyFilters(); applyExtraFilters();
+      document.querySelectorAll(".rec-cb,.sb-cb,.gtfs-cb").forEach(function(cb) {{ cb.checked = false; }});
+      applyFilters(); applyExtraFilters(); applyGtfsFilters();
     }};
     document.getElementById("btnActOnly").onclick = function() {{
       document.querySelectorAll(".fac-cb").forEach(function(cb) {{ cb.checked = (cb.getAttribute("data-kind") === "act"); }});
-      document.querySelectorAll(".rec-cb,.sb-cb").forEach(function(cb) {{ cb.checked = false; }});
-      applyFilters(); applyExtraFilters();
+      document.querySelectorAll(".rec-cb,.sb-cb,.gtfs-cb").forEach(function(cb) {{ cb.checked = false; }});
+      applyFilters(); applyExtraFilters(); applyGtfsFilters();
     }};
     document.getElementById("btnRecOnly").onclick = function() {{
-      document.querySelectorAll(".fac-cb,.sb-cb").forEach(function(cb) {{ cb.checked = false; }});
+      document.querySelectorAll(".fac-cb,.sb-cb,.gtfs-cb").forEach(function(cb) {{ cb.checked = false; }});
       document.querySelectorAll(".rec-cb").forEach(function(cb) {{ cb.checked = true; }});
-      applyFilters(); applyExtraFilters();
+      applyFilters(); applyExtraFilters(); applyGtfsFilters();
     }};
     document.getElementById("btnSbOnly").onclick = function() {{
-      document.querySelectorAll(".fac-cb,.rec-cb").forEach(function(cb) {{ cb.checked = false; }});
+      document.querySelectorAll(".fac-cb,.rec-cb,.gtfs-cb").forEach(function(cb) {{ cb.checked = false; }});
       document.querySelectorAll(".sb-cb").forEach(function(cb) {{ cb.checked = true; }});
-      applyFilters(); applyExtraFilters();
+      applyFilters(); applyExtraFilters(); applyGtfsFilters();
+    }};
+    document.getElementById("btnGtfsOnly").onclick = function() {{
+      document.querySelectorAll(".fac-cb,.rec-cb,.sb-cb").forEach(function(cb) {{ cb.checked = false; }});
+      document.querySelectorAll(".gtfs-cb").forEach(function(cb) {{ cb.checked = true; }});
+      if (cbGtfsStopsEl) cbGtfsStopsEl.checked = true;
+      if (gtfsRouteFilterEl) gtfsRouteFilterEl.value = "";
+      applyFilters(); applyExtraFilters(); applyGtfsFilters();
     }};
 
     document.getElementById("btnExport").onclick = function() {{
@@ -1563,6 +1937,7 @@ html = f'''<!DOCTYPE html>
       metaLines.push("座標: " + lat.toFixed(5) + ", " + lon.toFixed(5));
       if (note) metaLines.push(esc(note));
       var info = {{
+        memoKey: "search|" + label + "|" + lat.toFixed(5) + "," + lon.toFixed(5),
         title: label, badge: "検索地点", badgeColor: "#ef4444",
         short: "座標: " + lat.toFixed(5) + ", " + lon.toFixed(5),
         meta: metaLines.join("<br/>"),
@@ -1572,7 +1947,7 @@ html = f'''<!DOCTYPE html>
           var clr = elS.querySelector("[data-clear-pin]");
           if (clr) clr.onclick = function(ev) {{ ev.preventDefault(); clearSearchPin(); }};
           elS.querySelectorAll("[data-near-idx]").forEach(function(row) {{
-            row.onclick = function() {{ var f = FACS[Number(row.getAttribute("data-near-idx"))]; if (f) {{ flyTo(f.x, f.y, 120); showSheet(facInfoObj(f)); }} }};
+            row.onclick = function() {{ var f = FACS[Number(row.getAttribute("data-near-idx"))]; if (f) {{ ensureFacLayerOn(f); flyTo(f.x, f.y, 120); showSheet(facInfoObj(f)); }} }};
           }});
         }}
       }};
@@ -1703,6 +2078,21 @@ html = f'''<!DOCTYPE html>
           }}
         }}
       }}
+      // 1.85) 路線バス停（GTFS 277停留所）から名称一致
+      if (lq.length >= 2) {{
+        for (var gsi = 0; gsi < GTFS_STOPS.length && out.length < 8; gsi++) {{
+          var gsItem = GTFS_STOPS[gsi];
+          var gsn = (gsItem.n || "").toLowerCase();
+          if (gsn === lq || gsn.indexOf(lq) >= 0) {{
+            var gk = "GS:" + gsItem.id;
+            if (!seen[gk]) {{
+              seen[gk] = true;
+              var grNames = (gsItem.sch || []).map(function(x) {{ return x.rn; }}).join("／");
+              out.push({{ city: "紀の川市", title: gsItem.n + "（路線バス停）", lat: gsItem.lat, lon: gsItem.lon, exact: (gsn === lq), note: grNames || "紀の川市GTFSバス停" }});
+            }}
+          }}
+        }}
+      }}
       // 2) 紀の川市・岩出市 164大字・地番
       var exact = [], part = [];
       for (var i = 0; i < ADDR_LIST.length; i++) {{
@@ -1772,6 +2162,7 @@ html = f'''<!DOCTYPE html>
     requestAnimationFrame(function() {{ syncViewportMetrics(); fitToBoth(); }});
     applyFilters();
     applyExtraFilters();
+    applyGtfsFilters();
   }} catch (err) {{ showErr(err && err.message ? err.message : String(err)); }}
 }})();
 </script>
